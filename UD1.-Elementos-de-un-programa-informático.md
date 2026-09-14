@@ -1,0 +1,23 @@
+# Programas
+1.	Muestra por pantalla la suma de tres números enteros, introducidos por teclado.
+2.	Muestra por pantalla la suma de tres números reales, introducidos por teclado.
+3.	Muestra por pantalla la nota media de 3 notas reales, introducidos por teclado.
+4.	Lee dos números, calculando y escribiendo el valor de su suma, resta, producto y división.
+5.	Acepta un número entero y muestra por pantalla el número par(mayor) más próximo.
+6.	Escribir un programa que calcule el volumen y el área de una esfera.(v=4/3*PI*r3, s=4*PI*r2)
+7.	Toma como dato de entrada un número que corresponde a la longitud de un radio y nos calcula y escribe la longitud de la circunferencia, el área del círculo y el volumen de la esfera que se corresponden con dicho radio. l=2pr		a=pr2		v=4/3 p r3
+8.	Acepta un número entero de 4 cifras y lo muestra invertido por pantalla.
+9.	Lee una temperatura en la escala centígrada y nos calcula y escribe su valor en las escalas Reamur, Farenheit y Kelvin. Las equivalencias entre las diferentes escalas termométricas están reflejadas por las siguientes ecuaciones:
+ 
+10.	Algoritmo que lee el precio final pagado por un producto y su precio de tarifa y nos calcula el porcentaje de descuento que le ha sido aplicado.
+11.	Algoritmo que toma como datos de entrada el capital C en euros depositado en un banco, el interés R un tanto por ciento y el tiempo T en años que estará el mencionado capital depositado y nos calcula y escribe los intereses en euros que recibiremos transcurridos los T años. El cálculo se realiza por medio de la fórmula del interés simple.
+ 
+12.	Realiza un programa que calcule las soluciones reales de una ecuación de segundo grado, de la forma: ax2+bx+c=0
+13.	Realiza un programa que evalúe el polinomio: 6x4-x2+3x-5 para un valor determinado de x. Visualizar el resultado como se indica a continuación: 6x^4-x^2+3x-5=resultado.
+14.	Escribir un programa que lea por teclado un número n y lo visualice en decimal, octal y hexadecimal.
+15.	Escribir un programa que lea un carácter y muestre su código ASCII en decimal y hexadecimal.
+16.	Realiza un programa que calcule el coste de una llamada telefónica de acuerdo a las siguientes premisas:
+a) Toda llamada que dure menos de tres minutos cuesta 12 céntimos.
+b) Cada minuto adicional a partir de los tres cuesta 9 céntimos.
+
+17.	Escriba un programa que calcule la suma y la media de cuatro enteros introducidos por teclado.
