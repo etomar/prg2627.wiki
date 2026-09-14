@@ -1,5 +1,6 @@
 # Programas
 1.	Muestra por pantalla la suma de tres números enteros, introducidos por teclado.
+PRG1_1_Emiliano
 2.	Muestra por pantalla la suma de tres números reales, introducidos por teclado.
 3.	Muestra por pantalla la nota media de 3 notas reales, introducidos por teclado.
 4.	Lee dos números, calculando y escribiendo el valor de su suma, resta, producto y división.
