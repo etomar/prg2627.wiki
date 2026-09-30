@@ -8,7 +8,7 @@
 4.	Lee dos números, calculando y escribiendo el valor de su suma, resta, producto y división. 
 [[PRG1_4_Valeska]] | [[PRG1_4_MarcosH]]
 5.	Acepta un número entero y muestra por pantalla el número par(mayor) más próximo.
-6.	Escribir un programa que calcule el volumen y el área de una esfera.(v=4/3*PI*r3, s=4*PI*r2) [[PRG1_6_Xukai]] [[PRG1_6_Miguel]]
+6.	Escribir un programa que calcule el volumen y el área de una esfera.(v=4/3*PI*r3, s=4*PI*r2) [[PRG1_6_Xukai]]  [[PRG1_6_Miguel]]
 7.	Toma como dato de entrada un número que corresponde a la longitud de un radio y nos calcula y escribe la longitud de la circunferencia, el área del círculo y el volumen de la esfera que se corresponden con dicho radio. l=2pr		a=pr2		v=4/3 p r3 [[PRG1_7_Xukai]]  [[PRG1_7_Miguel]]
 8.	Acepta un número entero de 4 cifras y lo muestra invertido por pantalla. [[PRG1_8_Xukai]]
 9.	Lee una temperatura en la escala centígrada y nos calcula y escribe su valor en las escalas Reamur, Farenheit y Kelvin. Las equivalencias entre las diferentes escalas termométricas están reflejadas por las siguientes ecuaciones: [[PRG1_9_Miguel]]
