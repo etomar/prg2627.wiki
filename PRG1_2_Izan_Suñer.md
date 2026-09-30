@@ -2,17 +2,17 @@
 public class Main {
     public static void main(String[] args) {
         Scanner tec = new Scanner(System.in);
-        int primer_numero ;
-        int segundo_numero ;
-        int tercer_numero ;
+        double primer_numero ;
+        double segundo_numero ;
+        double tercer_numero ;
         
       System.out.println("dame un el primer numero");
-      primer_numero  = tec.nextInt();
+      primer_numero  = tec.nextDouble();
       System.out.println("dame un el segundo numero");
-      segundo_numero  = tec.nextInt();
+      segundo_numero  = tec.nextDouble();
       System.out.println("dame un el tercer numero");
-      tercer_numero  = tec.nextInt();
-      int suma = primer_numero + segundo_numero + tercer_numero;
+      tercer_numero  = tec.nextDouble();
+      double suma = primer_numero + segundo_numero + tercer_numero;
       System.out.println("La suma es: " + suma);
     }
 }
