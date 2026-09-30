@@ -1,16 +1,17 @@
 ´´´Java
-
 import java.util.Scanner;
 
-        public class Ejercicio_9b
+public class Ejercicio_9b
 
 {
 	public static void main (String args[]) 
 	
 	{
 
+
 	float a, b, c;
 	float sumaNumeros;
+
 
 
 	Scanner tec = new Scanner(System.in);
