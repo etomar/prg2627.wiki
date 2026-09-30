@@ -1,3 +1,4 @@
+```java
 public class Main {
     public static void main(String[] args) {
         Scanner tec = new Scanner(System.in);
@@ -13,3 +14,9 @@ public class Main {
       tercer_numero  = tec.nextInt();
       int suma = primer_numero + segundo_numero + tercer_numero;
       System.out.println("La suma es: " + suma);
+    }
+}
+    
+```
+
+
