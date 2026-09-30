@@ -1,4 +1,5 @@
-```// Autor: Andrei Anton Veres.
+```
+// Autor: Andrei Anton Veres.
 // Sumar tres enteros.
 
 import java.util.Scanner;
