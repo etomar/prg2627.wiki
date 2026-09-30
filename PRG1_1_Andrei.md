@@ -1,4 +1,4 @@
-// Autor: Andrei Anton Veres.
+```// Autor: Andrei Anton Veres.
 // Sumar tres enteros.
 
 import java.util.Scanner;
@@ -11,7 +11,6 @@ public class PRG1_1 {
 
  		int dato1, dato2, dato3, suma;
 
-		
 		System.out.println("Dame un número: ");
 		dato1 = tec.nextInt();
 		System.out.println("Dame un número: ");
@@ -25,3 +24,4 @@ public class PRG1_1 {
 		
 	}
 }
+``
