@@ -1,4 +1,4 @@
-´ ´ ´Java
+```Java
 //Autor MarcosH
 
 import java.util.Scanner;
@@ -23,4 +23,4 @@ public class SumaTresNumeros {
         teclado.close();
     }
 }
-´ ´ ´
+```
