@@ -1,4 +1,4 @@
-´´´Java
+```Java
 import java.util.Scanner;
 
 public class EjercicioUno {
