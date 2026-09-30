@@ -1,4 +1,4 @@
-`import java.util.Scanner;
+import java.util.Scanner;
 
 public class MediaNotas {
     public static void main(String[] args) {
@@ -16,4 +16,4 @@ System.out.println("la suma de los 3 es igual a : "+((nota+nota+nota3)/3));
 
 
     }
-}`
+}
