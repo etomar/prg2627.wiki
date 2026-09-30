@@ -1,6 +1,6 @@
 # Programas UD1
 1.	Muestra por pantalla la suma de tres números enteros, introducidos por teclado.
-[[PRG1_1_Emiliano]] | [[PRG1_1_EmilianoT]] | [[PRG1_1_MarcosH]] | [[PRG1_1_Xukai]] | [[PRG1_1_Alejandro]] | [[PRG1_1_Andrei]] | [[PRG1_1_Diego]] | [[PRG1_1_Ismael]] | [[PRG1_1_Jackson]] | [[PRG1_1_Izan_Suñer]] | [[PRG1_1_Bilal]] | [[PRG1_1_Izan_Aguirre]] | [[PRG1_1_Gabriel_Guillem]] | [[PRG1_1_Michelle]] | [[PRG1_1_Itzel]]
+[[PRG1_1_Emiliano]] | [[PRG1_1_EmilianoT]] | [[PRG1_1_MarcosH]] | [[PRG1_1_Xukai]] | [[PRG1_1_Alejandro]] | [[PRG1_1_Andrei]] | [[PRG1_1_Diego]] | [[PRG1_1_Ismael]] | [[PRG1_1_Jackson]] | [[PRG1_1_Izan_Suñer]] | [[PRG1_1_Bilal]] | [[PRG1_1_Izan_Aguirre]] | [[PRG1_1_Gabriel_Guillem]] | [[PRG1_1_Michelle]] | [[PRG1_1_Itzel]] | [[PRG1_1_David]]
 2.	Muestra por pantalla la suma de tres números reales, introducidos por teclado.
 [[PRG1_2_MarcosH]] | [[PRG1_2_Andrei]] | [[PRG1_2_Ismael]] | [[PRG1_2_Diego]] | [[PRG1_2_Alejandro]] | [[PRG1_2_Gabriel_Guillem]] | [[PRG1_2_Izan_Suñer]] |  [[PRG1_2_Itzel]] | [[PRG1_2_Jackson]]
 3.	Muestra por pantalla la nota media de 3 notas reales, introducidos por teclado.
@@ -9,7 +9,7 @@
 [[PRG1_4_Valeska]] | [[PRG1_4_MarcosH]] | [[PRG1_4_Diego]] | [[PRG1_4_Gabriel]]| [[PRG1_4_Itzel]] | [[PRG_1_4_Ismael]] | [[PRG1_4_Alejandro]]
 5.	Acepta un número entero y muestra por pantalla el número par(mayor) más próximo.
 [[PRG1_5_MarcosH]] | [[PRG1_5_Diego]] [[PRG1_5_Valeska]]| [[PRG1_5_Itzel]] | [[PRG1_5_Ismael]]
-6.	Escribir un programa que calcule el volumen y el área de una esfera.(v=4/3*PI*r3, s=4*PI*r2) [[PRG1_6_Xukai]] | [[PRG1_6_Miguel]] | [[PRG1_6_MarcosH]]| [[PRG1_6_Itzel]] | [[PRG1_6_Diego]] | [[PRG1_6_Ismael]]
+6.	Escribir un programa que calcule el volumen y el área de una esfera.(v=4/3*PI*r3, s=4*PI*r2) [[PRG1_6_Xukai]] | [[PRG1_6_Miguel]] | [[PRG1_6_MarcosH]] | [[PRG1_6_Itzel]] | [[PRG1_6_Diego]] | [[PRG1_6_Ismael]]
 7.	Toma como dato de entrada un número que corresponde a la longitud de un radio y nos calcula y escribe la longitud de la circunferencia, el área del círculo y el volumen de la esfera que se corresponden con dicho radio. l=2pr		a=pr2		v=4/3 p r3 [[PRG1_7_Xukai]] | [[PRG1_7_Miguel]]| [[PRG1_7_Itzel]] | [[PRG1_7_Diego]]
 8.	Acepta un número entero de 4 cifras y lo muestra invertido por pantalla. [[PRG1_8_Xukai]]| [[PRG1_8_Itzel]] | [[PRG_1_8_MarcosH]] | [[PRG_1_8_Ismael]]
 9.	Lee una temperatura en la escala centígrada y nos calcula y escribe su valor en las escalas Reamur, Farenheit y Kelvin. Las equivalencias entre las diferentes escalas termométricas están reflejadas por las siguientes ecuaciones: [[PRG1_9_Miguel]]
@@ -18,7 +18,7 @@
 [[PRG1_10_MarcosH]]
 11.	Algoritmo que toma como datos de entrada el capital C en euros depositado en un banco, el interés R un tanto por ciento y el tiempo T en años que estará el mencionado capital depositado y nos calcula y escribe los intereses en euros que recibiremos transcurridos los T años. El cálculo se realiza por medio de la fórmula del interés simple.
  
-12.	Realiza un programa que calcule las soluciones reales de una ecuación de segundo grado, de la forma: ax2+bx+c=0 [[PRG1_12_Xukai]] [[PRG1_12_David]]
+12.	Realiza un programa que calcule las soluciones reales de una ecuación de segundo grado, de la forma: ax2+bx+c=0 [[PRG1_12_Xukai]] | [[PRG1_12_David]]
 13.	Realiza un programa que evalúe el polinomio: 6x4-x2+3x-5 para un valor determinado de x. Visualizar el resultado como se indica a continuación: 6x^4-x^2+3x-5=resultado. [[PRG1_13_David]]
 14.	Escribir un programa que lea por teclado un número n y lo visualice en decimal, octal y hexadecimal.
 15.	Escribir un programa que lea un carácter y muestre su código ASCII en decimal y hexadecimal.
@@ -26,4 +26,4 @@
 a) Toda llamada que dure menos de tres minutos cuesta 12 céntimos.
 b) Cada minuto adicional a partir de los tres cuesta 9 céntimos. [[RGP1_16_Héctor]]
 
-17.	Escriba un programa que calcule la suma y la media de cuatro enteros introducidos por teclado. [[RGP1_17_Héctor]] | [[PGR1_17_Miguel]] | [[PRG1_17_Xukai]] | [[PRG1_17_Ismael]] [[PRG1_17_David]]
+17.	Escriba un programa que calcule la suma y la media de cuatro enteros introducidos por teclado. [[RGP1_17_Héctor]] | [[PGR1_17_Miguel]] | [[PRG1_17_Xukai]] | [[PRG1_17_Ismael]] | [[PRG1_17_David]]
