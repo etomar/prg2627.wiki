@@ -6,7 +6,7 @@ import java.util.Scanner;
 public class ParMayor {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
-        int num, resultado
+        int num, resultado;
 
         System.out.print("Introduce un número entero: ");
         num = teclado.nextInt();
