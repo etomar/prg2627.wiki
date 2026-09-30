@@ -6,8 +6,8 @@ public class CallTime {
         Scanner lector = new Scanner(System.in);
 
         System.out.println("Cuanto ha durado la llamada");
-        float duration = lector.nextFloat();
-        float cost = 12;
+        int duration = lector.nextInt();
+        int cost = 12;
 
         if (duration < 3) {
             System.out.println("El coste de la llamada es de " + cost + "céntimos");
@@ -19,5 +19,6 @@ public class CallTime {
         lector.close();
     }
 }
+
 
 ```
