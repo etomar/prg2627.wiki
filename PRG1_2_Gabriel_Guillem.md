@@ -1,3 +1,5 @@
+Autor GabrielG
+
 import java.util.Scanner;
 
 public class SumaTres_2 {
