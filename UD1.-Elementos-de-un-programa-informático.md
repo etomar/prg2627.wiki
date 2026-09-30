@@ -24,6 +24,6 @@
 15.	Escribir un programa que lea un carácter y muestre su código ASCII en decimal y hexadecimal.
 16.	Realiza un programa que calcule el coste de una llamada telefónica de acuerdo a las siguientes premisas:
 a) Toda llamada que dure menos de tres minutos cuesta 12 céntimos.
-b) Cada minuto adicional a partir de los tres cuesta 9 céntimos.
+b) Cada minuto adicional a partir de los tres cuesta 9 céntimos. [[RGP1_16_Héctor]]
 
 17.	Escriba un programa que calcule la suma y la media de cuatro enteros introducidos por teclado. [[RGP1_17_Héctor]] | [[PGR1_17_Miguel]]
