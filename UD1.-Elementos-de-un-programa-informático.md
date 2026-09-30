@@ -1,8 +1,8 @@
 # Programas UD1
 1.	Muestra por pantalla la suma de tres números enteros, introducidos por teclado.
-[[PRG1_1_Emiliano]] | [[PRG1_1_EmilianoT]] | [[PRG1_1_MarcosH]] | [[PRG1_1_Xukai]] | [[PRG1_1_Alejandro]] | [[PRG1_1_Andrei]] | [[PRG1_1_Diego]] | [[PRG1_1_Ismael]] | [[PRG1_1_Jackson]]
+[[PRG1_1_Emiliano]] | [[PRG1_1_EmilianoT]] | [[PRG1_1_MarcosH]] | [[PRG1_1_Xukai]] | [[PRG1_1_Alejandro]] | [[PRG1_1_Andrei]] | [[PRG1_1_Diego]] | [[PRG1_1_Ismael]] | [[PRG1_1_Jackson]] [[PRG1_1_Izan_Suñer]]
 2.	Muestra por pantalla la suma de tres números reales, introducidos por teclado.
-[[PRG1_2_MarcosH]] | [[PRG1_2_Andrei]] | [[PRG1_2_Ismael]] | [[PRG1_2_Alejandro]]
+[[PRG1_2_MarcosH]] | [[PRG1_2_Andrei]]
 3.	Muestra por pantalla la nota media de 3 notas reales, introducidos por teclado.
 [[PRG1_3_MarcosH]] | [[PRG1_3_Alejandro]]
 4.	Lee dos números, calculando y escribiendo el valor de su suma, resta, producto y división. 
