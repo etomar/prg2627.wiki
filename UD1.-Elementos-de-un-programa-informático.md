@@ -6,7 +6,7 @@
 3.	Muestra por pantalla la nota media de 3 notas reales, introducidos por teclado.
 [[PRG1_3_MarcosH]] | [[PRG1_3_Alejandro]] | [[PRG1_3_Diego]] | [[PRG1_3_Michelle]] | [[PRG_1_3_Ismael]]
 4.	Lee dos números, calculando y escribiendo el valor de su suma, resta, producto y división. 
-[[PRG1_4_Valeska]] | [[PRG1_4_MarcosH]]
+[[PRG1_4_Valeska]] | [[PRG1_4_MarcosH]] | [[PRG1_4_Diego]]
 5.	Acepta un número entero y muestra por pantalla el número par(mayor) más próximo.
 [[PRG1_5_MarcosH]]
 6.	Escribir un programa que calcule el volumen y el área de una esfera.(v=4/3*PI*r3, s=4*PI*r2) [[PRG1_6_Xukai]]  [[PRG1_6_Miguel]] | [[PRG1_6_MarcosH]]
