@@ -10,7 +10,7 @@ public class EjercicioSeis {
             
         area = 4.0 * Math.PI * Math.pow(radio, 2);
 
-        volumen = (4.0 / 3.0) * Math.PI * Math.pow(radio, 3);
+        volumen = 4.0 / 3.0 * Math.PI * Math.pow(radio, 3);
 
         System.out.println("Área de la esfera: " + area);
         System.out.println("Volumen de la esfera: " + volumen);
