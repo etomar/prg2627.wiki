@@ -11,10 +11,10 @@ public class ParMasProximo {
         int parMasProximo;
 
         if (numero % 2 == 0) {
-            // Ya es par, es el más próximo (mayor o igual)
+            
             parMasProximo = numero;
         } else {
-            // Es impar → el par mayor más próximo es numero + 1
+            
             parMasProximo = numero + 1;
         }
 
