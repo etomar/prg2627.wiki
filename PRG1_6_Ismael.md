@@ -8,10 +8,8 @@ public class Esfera {
 
         System.out.print("Introduce el radio de la esfera: ");
         double radio = sc.nextDouble();
-
         
         double volumen = (4.0 / 3.0) * Math.PI * Math.pow(radio, 3);
-
         
         double area = 4 * Math.PI * Math.pow(radio, 2);
 
