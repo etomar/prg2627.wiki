@@ -1,6 +1,6 @@
 # Programas UD1
 1.	Muestra por pantalla la suma de tres números enteros, introducidos por teclado.
-[[PRG1_1_Emiliano]] | [[PRG1_1_EmilianoT]] | [[PRG1_1_MarcosH]] | [[PRG1_1_Xukai]] | [[PRG1_1_Alejandro]]  [[PRG1_1_Andrei]]
+[[PRG1_1_Emiliano]] | [[PRG1_1_EmilianoT]] | [[PRG1_1_MarcosH]] | [[PRG1_1_Xukai]] | [[PRG1_1_Alejandro]] | [[PRG1_1_Andrei]]
 2.	Muestra por pantalla la suma de tres números reales, introducidos por teclado.
 [[PRG1_2_MarcosH]]
 3.	Muestra por pantalla la nota media de 3 notas reales, introducidos por teclado.
