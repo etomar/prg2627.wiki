@@ -23,8 +23,8 @@ public class Ejercicio_9f
 	System.out.println("Dame el radio: ");
 	radio = tec.nextFloat();
 	
-	volumen = (4/3) * Math.PI * Math.pow(radio, 3);
-	area = 4 * Math.PI * Math.pow(radio, 2);
+	volumen = (radio > 0) ? (4/3) * Math.PI * Math.pow(radio, 3) : Double.NaN;
+	area = (radio > 0) ? 4 * Math.PI * Math.pow(radio, 2) : Double.NaN;
 
 	System.out.println("El volumen de la esfera es: " + volumen);
 	System.out.println("El área de la esfera es: " + area);
