@@ -1,3 +1,4 @@
+```java
 import java.util.Scanner;
 public class suma {
     
@@ -25,3 +26,4 @@ public class suma {
 
     };
 }
+```
