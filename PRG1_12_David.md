@@ -1,4 +1,4 @@
-```
+```java
 import java.util.Scanner;
 
 public class Ejercicio_9l
@@ -41,4 +41,3 @@ public class Ejercicio_9l
 	}
 
 }
-```
