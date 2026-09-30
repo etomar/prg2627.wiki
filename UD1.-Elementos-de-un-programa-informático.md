@@ -1,6 +1,6 @@
 # Programas UD1
 1.	Muestra por pantalla la suma de tres números enteros, introducidos por teclado.
-[[PRG1_1_Emiliano]] | [[PRG1_1_EmilianoT]] | [[PRG1_1_MarcosH]] | [[PRG1_1_Xukai]] | [[PRG1_1_Alejandro]] | [[PRG1_1_Andrei]] | [[PRG1_1_Diego]] | [[PRG1_1_Ismael]] | [[PRG1_1_Jackson]] [[PRG1_1_Izan_Suñer]]
+[[PRG1_1_Emiliano]] | [[PRG1_1_EmilianoT]] | [[PRG1_1_MarcosH]] | [[PRG1_1_Xukai]] | [[PRG1_1_Alejandro]] | [[PRG1_1_Andrei]] | [[PRG1_1_Diego]] | [[PRG1_1_Ismael]] | [[PRG1_1_Jackson]]
 2.	Muestra por pantalla la suma de tres números reales, introducidos por teclado.
 [[PRG1_2_MarcosH]] | [[PRG1_2_Andrei]]
 3.	Muestra por pantalla la nota media de 3 notas reales, introducidos por teclado.
@@ -11,7 +11,7 @@
 [[PRG1_5_MarcosH]]
 6.	Escribir un programa que calcule el volumen y el área de una esfera.(v=4/3*PI*r3, s=4*PI*r2) [[PRG1_6_Xukai]]  [[PRG1_6_Miguel]]
 7.	Toma como dato de entrada un número que corresponde a la longitud de un radio y nos calcula y escribe la longitud de la circunferencia, el área del círculo y el volumen de la esfera que se corresponden con dicho radio. l=2pr		a=pr2		v=4/3 p r3 [[PRG1_7_Xukai]]  [[PRG1_7_Miguel]]
-8.	Acepta un número entero de 4 cifras y lo muestra invertido por pantalla. [[PRG1_8_Xukai]]
+8.	Acepta un número entero de 4 cifras y lo muestra invertido por pantalla. [[PRG1_8_Xukai]][[PRG1_8_Itzel]]
 9.	Lee una temperatura en la escala centígrada y nos calcula y escribe su valor en las escalas Reamur, Farenheit y Kelvin. Las equivalencias entre las diferentes escalas termométricas están reflejadas por las siguientes ecuaciones: [[PRG1_9_Miguel]]
  
 10.	Algoritmo que lee el precio final pagado por un producto y su precio de tarifa y nos calcula el porcentaje de descuento que le ha sido aplicado.
