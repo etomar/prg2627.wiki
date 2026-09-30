@@ -4,6 +4,7 @@
 2.	Muestra por pantalla la suma de tres números reales, introducidos por teclado.
 [[PRG1_2_MarcosH]]
 3.	Muestra por pantalla la nota media de 3 notas reales, introducidos por teclado.
+[[PRG1_3_MarcosH]]
 4.	Lee dos números, calculando y escribiendo el valor de su suma, resta, producto y división. [[PRG1_4_Valeska]]
 5.	Acepta un número entero y muestra por pantalla el número par(mayor) más próximo.
 6.	Escribir un programa que calcule el volumen y el área de una esfera.(v=4/3*PI*r3, s=4*PI*r2) [[PRG1_6_Xukai]]
