@@ -4,7 +4,7 @@
 2.	Muestra por pantalla la suma de tres números reales, introducidos por teclado.
 [[PRG1_2_MarcosH]] | [[PRG1_2_Andrei]] | [[PRG1_2_Ismael]] | [[PRG1_2_Diego]] | [[PRG1_2_Alejandro]] | [[PRG1_2_Gabriel_Guillem]] | [[PRG1_2_Izan_Suñer]] |  [[PRG1_2_Itzel]] | [[PRG1_2_Jackson]]
 3.	Muestra por pantalla la nota media de 3 notas reales, introducidos por teclado.
-[[PRG1_3_MarcosH]] | [[PRG1_3_Alejandro]] | [[PRG1_3_Diego]] | [[PRG1_3_Michelle]] | [[PRG_1_3_Ismael]] |[[PRG1_3_Gabriel_Guillem]] | [[PRG1_3_Itzel]]
+[[PRG1_3_MarcosH]] | [[PRG1_3_Alejandro]] | [[PRG1_3_Diego]] | [[PRG1_3_Michelle]] | [[PRG_1_3_Ismael]] |[[PRG1_3_Gabriel_Guillem]] | [[PRG1_3_Itzel]] | [[PRG1_2_Jackson]]
 4.	Lee dos números, calculando y escribiendo el valor de su suma, resta, producto y división. 
 [[PRG1_4_Valeska]] | [[PRG1_4_MarcosH]] | [[PRG1_4_Diego]] | [[PRG1_4_Gabriel]]| [[PRG1_4_Itzel]] | [[PRG_1_4_Ismael]]
 5.	Acepta un número entero y muestra por pantalla el número par(mayor) más próximo.
