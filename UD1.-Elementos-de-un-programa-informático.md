@@ -25,4 +25,4 @@
 a) Toda llamada que dure menos de tres minutos cuesta 12 céntimos.
 b) Cada minuto adicional a partir de los tres cuesta 9 céntimos.
 
-17.	Escriba un programa que calcule la suma y la media de cuatro enteros introducidos por teclado. [[RGP1_17_Héctor]] | [[RGP1_17_Miguel]]
+17.	Escriba un programa que calcule la suma y la media de cuatro enteros introducidos por teclado. [[RGP1_17_Héctor]] | [[PGR1_17_Miguel]]
