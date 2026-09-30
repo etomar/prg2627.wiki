@@ -1,3 +1,4 @@
+```java
 //Autor: Diego Romero Almenara
 
 import java.util.Scanner;
@@ -21,3 +22,4 @@ public class Ejercicio1 {
     }
 
 }
+```
