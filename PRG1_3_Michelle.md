@@ -9,13 +9,13 @@ public class PRG1_3_Michelle
     {
         double nota1, nota2, nota3;
 
-        System.out.print("Introduce la 1 nota: ");
+        System.out.print("Introduce la primera nota: ");
         nota1 = Double.parseDouble(sc.nextLine());
 
-        System.out.print("Introduce la 2 nota: ");
+        System.out.print("Introduce la segunda nota: ");
         nota2 = Double.parseDouble(sc.nextLine());
 
-        System.out.print("Introduce la 3 nota: ");
+        System.out.print("Introduce la tercera nota: ");
         nota3 = Double.parseDouble(sc.nextLine());
 
        double media = (nota1 + nota2 + nota3)/3;
