@@ -8,20 +8,20 @@ public class PRG1_1_Michelle
 
     public static void main(String[] args)
     {
-        int numero1, numero2, numero3;
+        int input;
 
-        System.out.print("Introduce un número: ");
-        numero1 = Integer.parseInt(sc.nextLine());
+        System.out.print("Introduce un numero: ");
+        input = Integer.parseInt(sc.nextLine());
 
-        System.out.print("Introduce un número: ");
-        numero2 = Integer.parseInt(sc.nextLine());
+        int miles = input / 1000;
+        int centenas = (input / 100) % 10;
+        int decenas = (input / 10) % 10;
+        int unidad = input % 10;
 
-        System.out.print("Introduce un número: ");
-        numero3 = Integer.parseInt(sc.nextLine());
-        
-        int suma = numero1 + numero2 + numero3;
+        int numeroInvertido = (unidad * 1000) + (decenas * 100) + (centenas * 10) + miles;
 
-        System.out.println("La suma de los números " + numero1 + " + " + numero2 + " + " + numero3 + "\nEs igual a: " + suma);
+        System.out.println("Numero invertido: " + numeroInvertido);
+
     }
 }
 ````
