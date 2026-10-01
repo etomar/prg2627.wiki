@@ -15,7 +15,7 @@
 9.	Lee una temperatura en la escala centígrada y nos calcula y escribe su valor en las escalas Reamur, Farenheit y Kelvin. Las equivalencias entre las diferentes escalas termométricas están reflejadas por las siguientes ecuaciones: [[PRG1_9_Miguel]] | [[PRG1_9_David]] | [[PRG1_9_Diego]]
  
 10.	Algoritmo que lee el precio final pagado por un producto y su precio de tarifa y nos calcula el porcentaje de descuento que le ha sido aplicado.
-[[PRG1_10_MarcosH]]
+[[PRG1_10_MarcosH]] | [[PRG1_10_Ismael]]
 11.	Algoritmo que toma como datos de entrada el capital C en euros depositado en un banco, el interés R un tanto por ciento y el tiempo T en años que estará el mencionado capital depositado y nos calcula y escribe los intereses en euros que recibiremos transcurridos los T años. El cálculo se realiza por medio de la fórmula del interés simple.
  
 12.	Realiza un programa que calcule las soluciones reales de una ecuación de segundo grado, de la forma: ax2+bx+c=0 [[PRG1_12_Xukai]] | [[PRG1_12_David]]
@@ -25,6 +25,6 @@
 15.	Escribir un programa que lea un carácter y muestre su código ASCII en decimal y hexadecimal. [[PRG1_15_Xukai]] | [[PRG1_16_MarcosH]]
 16.	Realiza un programa que calcule el coste de una llamada telefónica de acuerdo a las siguientes premisas:
 a) Toda llamada que dure menos de tres minutos cuesta 12 céntimos.
-b) Cada minuto adicional a partir de los tres cuesta 9 céntimos. [[RGP1_16_Héctor]] | [[PRG1_16_Xukai]] | [[PRG1_16_MarcosH]]
+b) Cada minuto adicional a partir de los tres cuesta 9 céntimos. [[RGP1_16_Héctor]] | [[PRG1_16_Xukai]]
 
 17.	Escriba un programa que calcule la suma y la media de cuatro enteros introducidos por teclado. [[RGP1_17_Héctor]] | [[PGR1_17_Miguel]] | [[PRG1_17_Xukai]] | [[PRG1_17_Ismael]] | [[PRG1_17_David]] | [[PRG_1_17_Diego]]
