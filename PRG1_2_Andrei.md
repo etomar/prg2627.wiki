@@ -5,9 +5,7 @@
 import java.util.Scanner;
 
 public class PRG1_2{
-
     public static void main(String[] args){
-
         Scanner tec = new Scanner(System.in);
 
         System.out.print("Introduce un número: ");
