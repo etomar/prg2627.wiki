@@ -7,7 +7,6 @@ public class Suma {
         int i = 1;
         double num1, num2, num3, suma;
 
-
     Scanner n = new Scanner(System.in);
 
     System.out.println("Introducir numero "+i);
@@ -21,7 +20,7 @@ public class Suma {
     
         suma = num1 + num2 + num3;
 
-    System.out.println("la suma de "+num1+", "+num2+ " y " +num3+ " = " +suma);
+    System.out.println("La suma de "+num1+", "+num2+ " y " +num3+ " = " +suma);
         n.close();
     }
     
