@@ -25,6 +25,6 @@
 15.	Escribir un programa que lea un carácter y muestre su código ASCII en decimal y hexadecimal. [[PRG1_15_Xukai]] | [[PRG1_15_MarcosH]] | [[RGP1_15_Héctor]]
 16.	Realiza un programa que calcule el coste de una llamada telefónica de acuerdo a las siguientes premisas:
 a) Toda llamada que dure menos de tres minutos cuesta 12 céntimos.
-b) Cada minuto adicional a partir de los tres cuesta 9 céntimos. [[RGP1_16_Héctor]] | [[PRG1_16_Xukai]]
+b) Cada minuto adicional a partir de los tres cuesta 9 céntimos. [[RGP1_16_Héctor]] | [[PRG1_16_Xukai]] | [[PRG1_16_MarcosH]]
 
 17.	Escriba un programa que calcule la suma y la media de cuatro enteros introducidos por teclado. [[RGP1_17_Héctor]] | [[PGR1_17_Miguel]] | [[PRG1_17_Xukai]] | [[PRG1_17_Ismael]] | [[PRG1_17_David]] | [[PRG_1_17_Diego]]
