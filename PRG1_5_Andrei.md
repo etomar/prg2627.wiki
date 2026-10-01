@@ -8,7 +8,7 @@ public class PRG1_5 {
     public static void main(String[] args) {
         Scanner tec = new Scanner(System.in);
 
-        System.out.print("Introduce un número entero: ");
+        System.out.print("Introduce el número entero: ");
         int numero = tec.nextInt();
 
         int res = (numero % 2 == 0) ? numero + 2 : numero + 1;
