@@ -1,4 +1,6 @@
 ```java
+// Autor: Andrei Anton Veres
+// Media de tres Numeros Reales
 import java.util.Scanner;
 
 public class NotaMedia {ç
