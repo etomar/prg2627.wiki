@@ -2,7 +2,7 @@
 1.	Muestra por pantalla la suma de tres números enteros, introducidos por teclado.
 [[PRG1_1_Emiliano]] | [[PRG1_1_EmilianoT]] | [[PRG1_1_MarcosH]] | [[PRG1_1_Xukai]] | [[PRG1_1_Alejandro]] | [[PRG1_1_Andrei]] | [[PRG1_1_Diego]] | [[PRG1_1_Ismael]] | [[PRG1_1_Jackson]] | [[PRG1_1_Izan_Suñer]] | [[PRG1_1_Bilal]] | [[PRG1_1_Izan_Aguirre]] | [[PRG1_1_Gabriel_Guillem]] | [[PRG1_1_Michelle]] | [[PRG1_1_Itzel]] | [[PRG1_1_David]]
 2.	Muestra por pantalla la suma de tres números reales, introducidos por teclado.
-[[PRG1_2_MarcosH]] | [[PRG1_2_Andrei]] | [[PRG1_2_Ismael]] | [[PRG1_2_Diego]] | [[PRG1_2_Alejandro]] | [[PRG1_2_Gabriel_Guillem]] | [[PRG1_2_Izan_Suñer]] |  [[PRG1_2_Itzel]] | [[PRG1_2_Jackson]] | [[PRG1_2_David]]
+[[PRG1_2_MarcosH]] | [[PRG1_2_Andrei]] | [[PRG1_2_Ismael]] | [[PRG1_2_Diego]] | [[PRG1_2_Alejandro]] | [[PRG1_2_Gabriel_Guillem]] | [[PRG1_2_Izan_Suñer]] |  [[PRG1_2_Itzel]] | [[PRG1_2_Jackson]] | [[PRG1_2_David]] | [[PRG1_2_Xukai]]
 3.	Muestra por pantalla la nota media de 3 notas reales, introducidos por teclado.
 [[PRG1_3_MarcosH]] | [[PRG1_3_Alejandro]] | [[PRG1_3_Diego]] | [[PRG1_3_Michelle]] | [[PRG_1_3_Ismael]] |[[PRG1_3_Gabriel_Guillem]] | [[PRG1_3_Itzel]] | [[PRG1_2_Jackson]] | [[PRG1_3_Andrei]] | [[PRG1_3_David]]
 4.	Lee dos números, calculando y escribiendo el valor de su suma, resta, producto y división. 
