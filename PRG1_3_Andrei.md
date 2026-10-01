@@ -23,7 +23,7 @@ public class NotaMedia {ç
 
         System.out.println("La Nota Media es: " + media);
 
-        teclado.close();
+        tec.close();
     }
 }
 ```
