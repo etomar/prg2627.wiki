@@ -4,10 +4,10 @@ import java.util.Scanner;
 public class Suma {
 
     public static void main(String[] args) {
-        int i;
+        int i = 1;
         double num1, num2, num3, suma;
 
-        i =1;
+
     Scanner n = new Scanner(System.in);
 
     System.out.println("Introducir numero "+i);
