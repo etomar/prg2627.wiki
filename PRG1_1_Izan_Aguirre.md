@@ -16,7 +16,6 @@ public class Suma {
         i++;    
     System.out.println("Introducir numero "+i);
         num3 = n.nextInt();
-        i++;    
     
         suma = num1 + num2 + num3;
 
