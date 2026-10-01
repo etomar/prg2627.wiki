@@ -9,14 +9,12 @@ public class ConversorBases {
         System.out.print("Introduce un número entero: ");
         int n = sc.nextInt();
 
-        // Decimal (ya lo tenemos en la variable n)
         System.out.println("Decimal:     " + n);
 
-        // Octal
+        
         String octal = Integer.toOctalString(n);
         System.out.println("Octal:       " + octal);
 
-        // Hexadecimal
         String hexadecimal = Integer.toHexString(n).toUpperCase();
         System.out.println("Hexadecimal: " + hexadecimal);
 
