@@ -1,7 +1,7 @@
 ```java
 import java.util.Scanner;
 
-public class suma {
+public class Suma {
 
     public static void main(String[] args) {
         int i;
@@ -18,7 +18,6 @@ public class suma {
         i++;    
     System.out.println("Introducir numero "+i);
         num3 = n.nextDouble();
-        i++;    
     
         suma = num1 + num2 + num3;
 
