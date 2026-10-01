@@ -1,6 +1,6 @@
 ```java
 import java.util.Scanner;
-public class suma {
+public class Suma {
     
     public static void main(String[] args){
 
@@ -24,6 +24,6 @@ public class suma {
     System.out.println("la suma de "+num1+", "+num2+ " y " +num3+ " = " +suma);
         n.close();
 
-    };
+    }
 }
 ```
