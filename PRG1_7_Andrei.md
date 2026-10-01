@@ -3,7 +3,9 @@
 // Tomar como dato de entrada la longitud de un radio y calcular longitud de la
 // circunferencia, el área del círculo y el volumen de la esfera correspondientes.
 
-// l = 2*PI*r    a = PI*r^2    v = 4/3*PI*r^3
+// l = 2 * PI * r
+// a = PI * r^2
+// v = 4/3 * PI * r^3
 
 import java.util.Scanner;
 
