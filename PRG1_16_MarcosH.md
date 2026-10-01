@@ -1,22 +1,28 @@
 ```Java
 //Autor MarcosH
 
+package Clase.Programacion;
+
 import java.util.Scanner;
 
-public class Caracter {
+public class Llamada {
     public static void main(String[] args) {
-      
+       
+        int minutos; 
+        int coste;
+
         Scanner teclado = new Scanner(System.in);
 
-        System.out.print("Introduce un carácter: ");
-        char caracter = teclado.next().charAt(0);
+        System.out.print("Introduce la duración de la llamada en minutos: ");
 
-        int codigo = (int) caracter;
+        minutos = teclado.nextInt();
 
-        System.out.println("Código ASCII en decimal: " + codigo);
-        System.out.printf("Código ASCII en hexadecimal: %x%n", codigo);
+        coste = 12 + Math.max(0, minutos - 3) * 9;
+
+        System.out.println("El coste de la llamada es: " + coste + " céntimos.");
 
         teclado.close();
     }
 }
+
 ```
