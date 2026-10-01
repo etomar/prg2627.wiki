@@ -10,7 +10,6 @@ public class ConversorBases {
         int n = sc.nextInt();
 
         System.out.println("Decimal:     " + n);
-
         
         String octal = Integer.toOctalString(n);
         System.out.println("Octal:       " + octal);
