@@ -21,7 +21,7 @@
 12.	Realiza un programa que calcule las soluciones reales de una ecuación de segundo grado, de la forma: ax2+bx+c=0 [[PRG1_12_Xukai]] | [[PRG1_12_David]]
 13.	Realiza un programa que evalúe el polinomio: 6x4-x2+3x-5 para un valor determinado de x. Visualizar el resultado como se indica a continuación: 6x^4-x^2+3x-5=resultado. [[PRG1_13_David]]
 14.	Escribir un programa que lea por teclado un número n y lo visualice en decimal, octal y hexadecimal.
-[[PRG1_14_MarcosH]] |[[PRG1_14_Xukai]] | [[PRG1_14_Héctor]] | [[PRG1_14_Ismael]]
+[[PRG1_14_MarcosH]] |[[PRG1_14_Xukai]] | [[PRG1_14_Héctor]] | [[PRG1_14_Ismael]] ! [[PRG1_14_David]]
 15.	Escribir un programa que lea un carácter y muestre su código ASCII en decimal y hexadecimal. [[PRG1_15_Xukai]] | [[PRG1_15_MarcosH]] | [[RGP1_15_Héctor]]
 16.	Realiza un programa que calcule el coste de una llamada telefónica de acuerdo a las siguientes premisas:
 a) Toda llamada que dure menos de tres minutos cuesta 12 céntimos.
