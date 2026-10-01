@@ -1,4 +1,4 @@
-```
+```java
 // Autor: Andrei Anton Veres.
 // Sumar tres enteros.
 
