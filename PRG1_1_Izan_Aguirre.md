@@ -22,7 +22,7 @@ public class suma {
         suma = num1 + num2 + num3;
 
     System.out.println("la suma de "+num1+", "+num2+ " y " +num3+ " = " +suma);
-
+        n.close();
 
     };
 }
