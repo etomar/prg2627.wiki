@@ -1,4 +1,5 @@
 ```java
+import java.util.Scanner;
 public class programacion {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
