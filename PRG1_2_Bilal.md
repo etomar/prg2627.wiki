@@ -2,7 +2,7 @@
 
 import java.util.Scanner;
 
-public class PRG1_2 {
+public class PRG1_3 {
     public static void main(String[] args) {
         Scanner tec = new Scanner(System.in);
 
