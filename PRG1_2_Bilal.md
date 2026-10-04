@@ -1,3 +1,5 @@
+```Java
+
 import java.util.Scanner;
 
 public class PRG1_2 {
@@ -20,3 +22,4 @@ public class PRG1_2 {
         tec.close();
     }
 }
+```
