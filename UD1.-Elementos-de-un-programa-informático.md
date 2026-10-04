@@ -16,7 +16,7 @@
  
 10.	Algoritmo que lee el precio final pagado por un producto y su precio de tarifa y nos calcula el porcentaje de descuento que le ha sido aplicado.
 [[PRG1_10_MarcosH]] | [[PRG1_10_Ismael]]
-11.	Algoritmo que toma como datos de entrada el capital C en euros depositado en un banco, el interés R un tanto por ciento y el tiempo T en años que estará el mencionado capital depositado y nos calcula y escribe los intereses en euros que recibiremos transcurridos los T años. El cálculo se realiza por medio de la fórmula del interés simple. [[PRG1_11_Xukai]]
+11.	Algoritmo que toma como datos de entrada el capital C en euros depositado en un banco, el interés R un tanto por ciento y el tiempo T en años que estará el mencionado capital depositado y nos calcula y escribe los intereses en euros que recibiremos transcurridos los T años. El cálculo se realiza por medio de la fórmula del interés simple. [[PRG1_11_Xukai]] [PRG1_11_Valeska]]
  
 12.	Realiza un programa que calcule las soluciones reales de una ecuación de segundo grado, de la forma: ax2+bx+c=0 [[PRG1_12_Xukai]] | [[PRG1_12_David]] | [[PRG1_12_Ismael]]
 13.	Realiza un programa que evalúe el polinomio: 6x4-x2+3x-5 para un valor determinado de x. Visualizar el resultado como se indica a continuación: 6x^4-x^2+3x-5=resultado. [[PRG1_13_David]]
