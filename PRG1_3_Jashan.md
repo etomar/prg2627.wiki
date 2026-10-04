@@ -17,12 +17,12 @@ public class Main {
         System.out.print("Introduce la tercera nota: ");
         nota3 = teclado.nextDouble();
         
-        // Calculamos la media (la suma va entre paréntesis)
+        
         notaMedia = (nota1 + nota2 + nota3) / 3;
         
         System.out.println("La nota media es: " + notaMedia);
         
-        teclado.close(); // Cerrado correctamente al final
+        teclado.close(); 
     }
 }
 ```
