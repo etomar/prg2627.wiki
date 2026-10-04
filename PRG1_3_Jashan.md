@@ -7,8 +7,8 @@ public class Main {
         Scanner teclado = new Scanner(System.in);
         
         double nota1, nota2, nota3, notaMedia;
-        
-        System.out.print("Introduce la primera nota: ");
+
+       System.out.print("Introduce la primera nota: ");
         nota1 = teclado.nextDouble();
         
         System.out.print("Introduce la segunda nota: ");
@@ -21,7 +21,7 @@ public class Main {
         notaMedia = (nota1 + nota2 + nota3) / 3;
         
         System.out.println("La nota media es: " + notaMedia);
-        
+
         teclado.close(); 
     }
 }
