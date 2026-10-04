@@ -9,7 +9,6 @@ public class PRG1_1 {
         int dato1, dato2, dato3, suma;
         Scanner tec = new Scanner(System.in);
 
-        
         System.out.println("Dame un número: ");
         dato1 = tec.nextInt();
         
