@@ -18,7 +18,6 @@ public class PRG1_1 {
         System.out.println("Dame un número: ");
         dato3 = tec.nextInt();
 
-      
         suma = dato1 + dato2 + dato3;
 
        
