@@ -1,4 +1,5 @@
 ´´´Java
+
 import java.util.Scanner;
 
 public class PRG1_6 {
