@@ -5,16 +5,18 @@ public class programacion {
         Scanner scanner = new Scanner(System.in);
        double radio;
        double area;
-       double perimetro;
-        System.out.print("Dame el radio del circulo para calcular su area y perimetro: ");
+       double volumen;
+       double longuitud;
+        System.out.print("Dame la longuitud del radio de la esfera para calcular su area y volumen: ");
         radio = scanner.nextDouble();
-       area = Math.PI * Math.pow(radio, 2);
-       perimetro = 2 * Math.PI * radio;
-       System.out.println("El área del círculo es: " + area);
-       System.out.println("El perímetro del círculo es: " + perimetro);
+        longuitud = 2 * radio;
+       area = 4 * Math.PI * Math.pow(radio, 2);
+       volumen = (4/3) * Math.PI * Math.pow(radio, 3);
+       System.out.println("El área de la esfera es: " + area);
+       System.out.println("El volumen de la esfera es: " + volumen);
+       System.out.println("La longitud del radio de la esfera es: " + longuitud);
     }
 }
-
 
 
 ```
