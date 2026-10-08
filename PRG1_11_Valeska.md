@@ -17,7 +17,7 @@ public class Ejercicio11 {
         System.out.print("Introduce los años: ");
         t = sc.nextInt();
 
-        intereses = c * (r/100) * t;
+        intereses = c * r/100 * t;
 
         System.out.print("Los intereses que se recibirán en " + t + " años son: " + intereses + "€");
     }
