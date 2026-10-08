@@ -1,4 +1,4 @@
-´´´Java
+```Java
 
 //Autor MarcosH
 
@@ -25,4 +25,4 @@ public class Capital_Tiempo {
         tec.close();
     }
 }
-´´´
+```
