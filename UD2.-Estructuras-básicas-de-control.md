@@ -1,1 +1,123 @@
 # Programas
+(También disponibles en pdf)
+Realiza el ordinograma o el pseudocódigo y la codificación en Java de los siguientes ejercicios:
+
+1.	Algoritmo que lee dos números y nos dice cuál es el mayor o si son iguales.
+2.	Algoritmo que lee tres números distintos y nos dice cuál de ellos es el mayor.
+3.	Algoritmo que lee tres números cualesquiera y los escribe ordenados de forma ascendente.
+4.	Algoritmo que lee una calificación numérica entre 0 y 10 y la transforma en calificación alfabética, escribiendo el resultado.
+5.	Algoritmo que lee tres números cualesquiera y nos indica todas sus relaciones de igualdad.
+6.	Algoritmo que recibe como datos de entrada una hora expresada en horas, minutos y segundos que nos calcula y escribe la hora, minutos y segundos que serán, transcurrido un segundo.
+7.	Acepta un carácter inicial de una calificación (I, s, B, N, S) y muestra el mensaje alfabético de la nota correspondiente (Insuficiente, suficiente, Bien, ...).
+8.	Acepta un número entero por teclado, y muestra un mensaje indicando si el número es positivo, negativo o nulo.
+9.	Acepta un número entero por teclado, y muestra por pantalla su valor absoluto.
+10.	Acepta 4 números por teclado y muestra el mayor por pantalla.
+11.	Acepta fecha en formato numérico y muestra por pantalla el mes en formato alfabético (Enero, Febrero,...).
+12.	Acepta la fecha en formato numérico (dd, mm y aaaa) y muestra por pantalla un mensaje si la fecha es o no correcta. Un año es bisiesto si es divisible entre 4 pero no entre 100, excepto aquellos años que son divisibles entre 400, que sí son bisiestos.
+13.	Calculo de una factura del teléfono. Acepta la lectura anterior, la lectura actual y el número de llamadas. Los gastos fijos se calculan multiplicando por 4 el nº de llamadas. Los gastos de consumo se calculan por tramos, hasta 100 pasos a 7 céntimos el paso, los que pasen de 100 hasta 250 a 6 céntimos el paso y los que pasen de 250 a 4 céntimos el paso. Finalmente se calcula el IVA y se visualizan los gastos fijos, de consumo, el IVA y el total de la factura.
+14.	Acepta 5 caracteres que forman una palabra y comprueba si es palíndroma. (Ej.: SACAS)
+15.	Acepta las notas de tres evaluaciones y calcula la media si están todas aprobadas. Si tiene una suspendida, se pide la nota de recuperación y si esta es 5, 6 o 7 su nota final es un 5, y si es 8, 9 o 10 la nota final es un 6, en otro caso será un 4. Si ha suspendido más de una evaluación se le pide la nota de suficiencia que es la nota final.
+16.	Acepta 10 números enteros y muestra su suma.
+17.	Muestra por pantalla la suma de los 50 primeros naturales, empezando desde el 0.
+18.	Multiplica 2 números enteros aceptados por teclado, mediante sumas sucesivas.
+19.	Multiplica 2 números enteros aceptados por teclado, mediante sumas sucesivas, optimizando proceso.
+20.	Calcula la potencia de 2 números aceptados por teclado mediante productos.
+21.	Calcula el cociente de 2 números enteros aceptados por teclado mediante restas sucesivas.
+22.	Algoritmo que lee un número entero y positivo N y escribe los N primeros términos de la sucesión de Fibonacci. La sucesión se caracteriza porque cada término es igual a la suma de sus dos anteriores, a0=1; a1=1; an=an-1 + an-2
+23.	Acepta 100 números y muestra cuantos de dichos números son iguales, menores o mayores que 0.
+24.	Acepta un número entero (validando que no sea negativo) y muestra cuantos dígitos tiene.
+25.	Acepta 10 enteros y muestra el par mayor y el impar menor.
+26.	Acepta texto(que termina con un punto) y muestra los siguientes datos: número de caracteres, número de palabras y de frases(separadas por punto y coma), número de palabras por frase.
+27.	Realiza el juego del Master Mind(indica los muertos y heridos de cada tirada) con 2 caracteres y 2 intentos.
+28.	Acepta una serie de notas (finalizando con una negativa) y calcula la media.
+29.	Acepta la temperatura de 10 días, 5 por día, indicando cuantos días la temperatura media fue < 0.
+30.	Acepta un número entero y comprueba si es primo o no.
+31.	En un determinado comercio se realiza un descuento dependiendo del precio de cada producto. Si el precio es inferior a 6 euros, no se hace descuento; si es mayor o igual a 6 euros y menos que 60 euros, se hace un 5 por 100 de descuento, y si es mayor o igual a 60 euros, se hace un 10 por 100 de descuento. Hacer el algoritmo que lee el precio de un producto y nos calcula y escribe su precio final.
+32.	Algoritmo que lee tres números distintos y nos dice cuál de ellos es el menor.
+33.	Algoritmo que lee tres números cualesquiera y los escribe ordenados de forma descendente.
+34.	Algoritmo que lee cuatro números A, B, C y D cualesquiera y nos indica todas sus relaciones de igualdad (son los cuatro iguales, son iguales A y C, son iguales B, C y D, son iguales A y C al tiempo que B y D, etc.)
+35.	Algoritmo que lee como datos de entrada una fecha expresada en día (del 1 al 31), mes (del 1 al 12) y años (en número) y nos dice la fecha que será el día siguiente. Se supondrá que febrero tiene siempre 28 días.
+36.	Algoritmo que lee dos números enteros, positivos y distintos y nos dice si el mayor es múltiplo del menor o, lo que es lo mismo, si el menor es divisor del mayor.
+37.	Algoritmo que calcula la edad de una persona recibiendo como datos de entrada la fecha de nacimientos y la fecha actual, ambas en tres variables que recibirán el día (del 1 al 31), el mes (del 1 al 12) y el año en número entero.
+_________________________________________________________________________
+38.	Algoritmo que lee una secuencia de números no nulos, termina con la introducción de un 0, y obtiene e imprime el mayor, visualizando un mensaje de si se ha leído algún número negativo.
+39.	Algoritmo que lee un número entero positivo N y calcula e imprime su factorial N!.
+40.	Algoritmo que lee tres números A, B y C, los imprime en orden creciente e indica si fueron introducidos en ese orden.
+41.	Algoritmo que genera la lista de los N primeros números primos, siendo N el dato de entrada.
+42.	Algoritmo que calcula e imprime los números perfectos menores que 1000. (Un número es perfecto si la suma de sus divisores, excepto él mismo, es igual al propio número.)
+43.	Algoritmo que calcula el máximo común divisor de dos números enteros positivos por el algoritmo de Euclides.
+44.	Algoritmo que determina si dos números enteros positivos son amigos. (Dos números son amigos si la suma de los divisores del primero, excepto él mismo, es igual al segundo, y viceversa.)
+45.	Algoritmo que lee un número entero positivo N e imprime su tabla de multiplicar.
+46.	Algoritmo que lee un número entero y positivo N y escribe la lista de sus divisores.
+47.	Algoritmo que lee un número entero y positivo N y calcula y escribe la suma de sus divisores.
+48.	Programa que lee una frase en una línea y cuenta su número de vocales.
+49.	Programa que obtiene e imprime la lista de interés producido y capital acumulado anualmente, por un capital inicial C, impuesto con un rédito R durante N años a interés compuesto. El interés anual obtenido se calcula mediante la fórmula:
+ 
+El capital se incrementa cada año con los intereses producidos en el mismo.
+50.	Programa que calcula e imprime el valor del número e como suma de la serie:
+1 / i! = 1/0! + 1/1! + 1 / 2! + … +1/N!
+El resultado se obtendrá con una precisión superior a un valor P, que será el dato de entrada. El programa ha de obtener y acumular sumando de la serie hasta el primero que sea inferior a P.
+51.	Programa que calcula el producto de dos números enteros positivos mediante el denominado “algoritmo ruso del producto”.
+Este algoritmo consiste en duplicar el primer factor y dividir (cociente entero) por 2 el segundo hasta que el segundo factor se hace 0. Cuando el segundo factor es impar se acumula el primer factor donde se va a obtener el resultado. Ejemplo:
+Primer factor	Segundo factor	Acumulador
+25		6		0
+50		3		50
+100		1		150
+200		0		150
+52.	Programa que lee 100 datos, compuesto cada uno de ellos por la inicial del nombre de la persona y su sueldo neto mensual, y obtiene e imprime el nombre y sueldo de la persona que más cobra y de la que menos. Si hay varias se imprime la primera que aparezca en la secuencia de entrada.
+53.	Programa que recibe como datos de entrada dos números enteros positivos N y M, y calcula e imprime los múltiplos de N, inferiores a M, sean capicúas.
+54.	Programa que lee una fecha en formato día (1 a 31), mes (1 a 12) y años (en número) y obtiene el número de orden del día en el total del año.
+Ejemplo: Si se lee 01 03 1992, se obtiene 61 de 1992.
+55.	Programa que lee el número de orden de un día y su año e indica de qué fecha se trata.
+Ejemplo: Si se lee 61 de 1992, se obtiene 01 03 1992.
+56.	Programa que lee un número N entero positivo y obtiene su descomposición factorial (sus factores primos).
+57.	Programa que lee dos números N1 y N2 enteros positivos y obtiene su mínimo común múltiplo. (Se sabe que el mínimo común múltiplo de dos números es igual a su producto N1 · N2 dividido entre su MCD).
+58.	Programa que lee una secuencia de calificaciones numéricas (entre 0 y 10) que termina con el valor -1 y calcula e imprime la media aritmética, el número y porcentaje de aprobados y el número y porcentaje de suspensos.
+59.	Programa que calcula el valor de ex según la fórmula:
+  Siendo los datos de entrada X(real) y N(entero positivo).
+60.	Realiza un programa utilizando bucles que muestre la siguiente figura por pantalla:
+*
+**
+***
+****
+*****
+61.	Realiza un programa utilizando bucles que muestre la siguiente figura por pantalla:
+      *
+    ***
+  *****
+*******
+  *****
+    ***
+      *
+62.	Realiza un programa utilizando bucles que muestre la siguiente figura por pantalla:
+      *
+    *  *
+  *      *
+*          *
+  *      *
+    *   *
+      *
+
+
+
+ 
+
+AMPLIACIÓN DE JERCICIOS.
+1)	Realiza un programa que calcule las soluciones reales de una ecuación de segundo grado, de la forma: ax2+bx+c=0
+2)	Realiza un programa que calcule el coste de una llamada telefónica de acuerdo a las siguientes premisas:
+a) Toda llamada que dure menos de tres minutos cuesta 30 céntimos.
+b) Cada minuto adicional a partir de los tres cuesta 9 céntimos.
+3)	Realizar un programa que pide las calificaciones de un alumno (I, s, B, N, S) y visualiza la media de estas.
+4)	Realiza un programa que calcule la suma de la serie 3+7+11+... hasta llegar al 1500 mediante los tres tipos de bucles estudiados.
+5)	Introducir dos números por teclado y mediante un menú calcular su suma, resta, multiplicación o división.
+6)	Desarrollar un programa que determine en un conjunto de 100 números introducidos por teclado cuántos son menores de 15, cuántos mayores de 55 y cuántos están comprendidos entre 45 y 55.
+7)	Imprimir todos los múltiplos de 3 que hay entre dos cantidades determinadas introducidas por teclado.
+8)	Escribir un programa que acepte dos números enteros n y m. Realizar un bucle hasta que se alcancen n iteraciones o hasta que el valor de m sea negativo. Cada iteración el bucle debe decrementar m dos veces y escribir el mensaje “iteración i”.
+9)	Realizar un programa que dada una determinada hora con el siguiente formato, HH:MM:SS, calcule la hora dentro de n minutos y m segundos.
+10)	Una fábrica tiene 25 empleados, que trabajan en dos turnos, mañana y tarde. Realizar un programa que calcule el salario diario de cada uno de los empleados y el total que debe pagar la empresa diariamente en este concepto, según las siguientes premisas:
+a) Hora mañana: 5 euros.
+b) Hora tarde: 6 euros.
+c) En caso de ser festivo el valor de la hora se incrementa un 25% más.
+11)	Introducir a través del teclado la fecha actual con el siguiente formato: DD:MM:AA. Calcular la fecha dentro de n días.
+12)	Escribir un programa que lea una frase y dé como resultado el número de palabras con al menos cuatro vocales diferentes. Suponer que una palabra está separada de otra por uno o más espacios en blanco y que la frase acaba con el carácter (“\n”).
+13)	Realizar un programa que calcule la suma de los valores comprendidos entre dos números m y n, que sean múltiplos de 5. El programa verificará que m<n. Si m>n, intercambiará estos valores.
