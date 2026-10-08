@@ -11,7 +11,7 @@ public class EjercicioOnce {
         System.out.print("Introduce el interés (%): ");
         r = sc.nextDouble();
 
-        System.out.print("Introduce el tiempo: ");
+        System.out.print("Introduce los años: ");
         t = sc.nextDouble();
 
         result  = c * r * t / 100;
