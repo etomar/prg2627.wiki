@@ -5,7 +5,7 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 
 1.	Algoritmo que lee dos números y nos dice cuál es el mayor o si son iguales. [[PRG2_1_Xukai]]
 2.	Algoritmo que lee tres números distintos y nos dice cuál de ellos es el mayor. [[PRG2_2_Xukai]]
-3.	Algoritmo que lee tres números cualesquiera y los escribe ordenados de forma ascendente.
+3.	Algoritmo que lee tres números cualesquiera y los escribe ordenados de forma ascendente. [[PRG2_3_Xukai]]
 4.	Algoritmo que lee una calificación numérica entre 0 y 10 y la transforma en calificación alfabética, escribiendo el resultado.
 5.	Algoritmo que lee tres números cualesquiera y nos indica todas sus relaciones de igualdad.
 6.	Algoritmo que recibe como datos de entrada una hora expresada en horas, minutos y segundos que nos calcula y escribe la hora, minutos y segundos que serán, transcurrido un segundo.
