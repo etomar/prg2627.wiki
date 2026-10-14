@@ -21,6 +21,7 @@ public class Ejercicio1 {
         System.out.println("Los valores son iguales. " + n1 + " = " + n2);
     }
 
+    sc.close();
     }
 }
 ```
