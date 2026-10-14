@@ -20,11 +20,15 @@ public class Ejercicio2 {
 
         if (n2 > max) {
             max = n2;
-        } else if (n3 > max) {
+        }
+        
+        if (n3 > max) {
             max = n3;
         }
+
         System.out.println("El valor más grande es: " + max);
 
+        sc.close();
     }
 }
 ```
