@@ -4,7 +4,7 @@
 Realiza el ordinograma o el pseudocódigo y la codificación en Java de los siguientes ejercicios:
 
 1.	Algoritmo que lee dos números y nos dice cuál es el mayor o si son iguales. [[PRG2_1_Xukai]]
-2.	Algoritmo que lee tres números distintos y nos dice cuál de ellos es el mayor.
+2.	Algoritmo que lee tres números distintos y nos dice cuál de ellos es el mayor. [[PRG2_2_Xukai]]
 3.	Algoritmo que lee tres números cualesquiera y los escribe ordenados de forma ascendente.
 4.	Algoritmo que lee una calificación numérica entre 0 y 10 y la transforma en calificación alfabética, escribiendo el resultado.
 5.	Algoritmo que lee tres números cualesquiera y nos indica todas sus relaciones de igualdad.
