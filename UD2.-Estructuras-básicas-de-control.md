@@ -12,7 +12,7 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 7.	Acepta un carácter inicial de una calificación (I, s, B, N, S) y muestra el mensaje alfabético de la nota correspondiente (Insuficiente, suficiente, Bien, ...).
 8.	Acepta un número entero por teclado, y muestra un mensaje indicando si el número es positivo, negativo o nulo. | [[PRG2_8_David]] |
 9.	Acepta un número entero por teclado, y muestra por pantalla su valor absoluto.
-10.	Acepta 4 números por teclado y muestra el mayor por pantalla.
+10.	Acepta 4 números por teclado y muestra el mayor por pantalla. | [[PRG2_10_David]] |
 11.	Acepta fecha en formato numérico y muestra por pantalla el mes en formato alfabético (Enero, Febrero,...).
 12.	Acepta la fecha en formato numérico (dd, mm y aaaa) y muestra por pantalla un mensaje si la fecha es o no correcta. Un año es bisiesto si es divisible entre 4 pero no entre 100, excepto aquellos años que son divisibles entre 400, que sí son bisiestos.
 13.	Calculo de una factura del teléfono. Acepta la lectura anterior, la lectura actual y el número de llamadas. Los gastos fijos se calculan multiplicando por 4 el nº de llamadas. Los gastos de consumo se calculan por tramos, hasta 100 pasos a 7 céntimos el paso, los que pasen de 100 hasta 250 a 6 céntimos el paso y los que pasen de 250 a 4 céntimos el paso. Finalmente se calcula el IVA y se visualizan los gastos fijos, de consumo, el IVA y el total de la factura.
