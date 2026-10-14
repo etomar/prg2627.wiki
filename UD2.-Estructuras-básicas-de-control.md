@@ -10,7 +10,7 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 5.	Algoritmo que lee tres números cualesquiera y nos indica todas sus relaciones de igualdad. | [[PRG2_5_Itzel]] |
 6.	Algoritmo que recibe como datos de entrada una hora expresada en horas, minutos y segundos que nos calcula y escribe la hora, minutos y segundos que serán, transcurrido un segundo.
 7.	Acepta un carácter inicial de una calificación (I, s, B, N, S) y muestra el mensaje alfabético de la nota correspondiente (Insuficiente, suficiente, Bien, ...).
-8.	Acepta un número entero por teclado, y muestra un mensaje indicando si el número es positivo, negativo o nulo.
+8.	Acepta un número entero por teclado, y muestra un mensaje indicando si el número es positivo, negativo o nulo. | [[PRG2_8_David]] |
 9.	Acepta un número entero por teclado, y muestra por pantalla su valor absoluto.
 10.	Acepta 4 números por teclado y muestra el mayor por pantalla.
 11.	Acepta fecha en formato numérico y muestra por pantalla el mes en formato alfabético (Enero, Febrero,...).
