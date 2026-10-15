@@ -1,31 +1,23 @@
 ```` java
+// Autor: jackson
+// Acepta un número entero y muestra por pantalla el número par (mayor) más próximo.
+
 import java.util.Scanner;
 
-public class PRG1_1_Jackson
-{
-    public static void main(String[] args)
-    {
-        Scanner scan = new Scanner(System.in);
+public class Eje1_5 {
 
-        double num1;
-        double num2;
-        double num3;
-        double suma;
+    public static void main(String[] args) {
 
-        System.out.println("ingrese el numero 1: ");
-        num1 = scan.nextDouble();
+        Scanner tec = new Scanner(System.in);
 
-        System.out.println("ingrese el numero 2: ");
-        num2 = scan.nextDouble();
+        System.out.print("Introduce un número entero: ");
+        int numero = tec.nextInt();
 
-        System.out.println("ingrese el numero 3: ");
-        num3 = scan.nextDouble();
+        String mensaje = (numero % 2 == 0) ? "es par" : "es impar";
 
-        suma = num1 + num2 + num3;
+        System.out.println( mensaje);
 
-        System.out.println("la nota final es de: "  + suma);
+        tec.close();
     }
-    
 }
-
 ````
