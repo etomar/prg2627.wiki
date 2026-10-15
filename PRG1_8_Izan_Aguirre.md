@@ -1,3 +1,4 @@
+```java
 import java.util.Scanner;
 public class Inv{
 
@@ -23,3 +24,4 @@ public class Inv{
     
     }
 }
+```
