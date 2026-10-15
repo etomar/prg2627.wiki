@@ -4,7 +4,7 @@
 
 import java.util.Scanner;
 
-public class Eje1_5 {
+public class Eje1_4 {
 
     public static void main(String[] args) {
 
