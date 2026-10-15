@@ -1,10 +1,13 @@
 ```java
 import java.util.Scanner;
 
+// Autor: Andrei Anton Veres
+// Descripción: Algoritmo que recibe como datos de entrada una hora expresada en horas, minutos y segundos que nos 
+// calcula y escribe la hora, minutos y segundos que serán, transcurrido un segundo. 
+// Fecha: 15/10/2026
+
 public class PRG2_6 {
 
-    // Algoritmo que recibe una hora en horas, minutos y segundos,
-    // y calcula la hora que será un segundo después.
     public static void main(String[] args) {
         Scanner tec = new Scanner(System.in);
 
