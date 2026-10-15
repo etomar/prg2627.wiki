@@ -1,4 +1,9 @@
 ```Java
+/*
+Autor:Alejandro
+Fecha:14/10/26
+Algoritmo que lee tres números cualesquiera y los escribe ordenados de forma ascendente.
+*/
 import java.util.Scanner;
 
     public class prg2_ej3 {
