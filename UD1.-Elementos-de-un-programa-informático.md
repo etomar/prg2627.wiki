@@ -22,7 +22,7 @@
 13.	Realiza un programa que evalúe el polinomio: 6x4-x2+3x-5 para un valor determinado de x. Visualizar el resultado como se indica a continuación: 6x^4-x^2+3x-5=resultado. [[PRG1_13_David]] | [[PRG1_13_Diego]] | [[PRG1_13_Ismael]] | [[PRG1_13_Izan_Suñer]] |
 14.	Escribir un programa que lea por teclado un número n y lo visualice en decimal, octal y hexadecimal.
 [[PRG1_14_MarcosH]] |[[PRG1_14_Xukai]] | [[PRG1_14_Héctor]] | [[PRG1_14_Ismael]] | [[PRG1_14_David]] | [[PRG1_14_Alvaro]]
-15.	Escribir un programa que lea un carácter y muestre su código ASCII en decimal y hexadecimal. [[PRG1_15_Xukai]] | [[PRG1_15_MarcosH]] | [[RGP1_15_Héctor]] | [[PRG1_15_Ismael]] | [[PRG1_15_Diego]]
+15.	Escribir un programa que lea un carácter y muestre su código ASCII en decimal y hexadecimal. [[PRG1_15_Xukai]] | [[PRG1_15_MarcosH]] | [[RGP1_15_Héctor]] | [[PRG1_15_Ismael]] | [[PRG1_15_Diego]] | [[PRG1_15_David]] |
 16.	Realiza un programa que calcule el coste de una llamada telefónica de acuerdo a las siguientes premisas:
 a) Toda llamada que dure menos de tres minutos cuesta 12 céntimos.
 b) Cada minuto adicional a partir de los tres cuesta 9 céntimos. [[RGP1_16_Héctor]] | [[PRG1_16_Xukai]] | [[PRG1_16_MarcosH]] | [[PRG1_16_Ismael]] | [[PRG1_16_Diego]]
