@@ -5,19 +5,19 @@ public class SumaMedia4Enteros {
         Scanner tec = new Scanner(System.in);
 
     System.out.println("Pon la primera nota");
-    double nota1 = tec.nextDouble();
+    int nota1 = tec.nextInt();
 
     System.out.println("Pon la segunda nota");
-    double nota2 = tec.nextDouble();
+    int nota2 = tec.nextInt();
 
     System.out.println("Pon la tercera nota");
-    double nota3 = tec.nextDouble();
+    int nota3 = tec.nextInt();
 
     System.out.println("Pon la cuarta nota");
-    double nota4 = tec.nextDouble();
+    int nota4 = tec.nextInt();
 
-    double suma = nota1 + nota2 + nota3 + nota4;
-    double media = suma / 4;
+    int suma = nota1 + nota2 + nota3 + nota4;
+    int media = suma / 4;
 
     System.out.println("La suma de las notas da " + suma + " y la nota media es " + media);
     }
