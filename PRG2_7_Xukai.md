@@ -39,6 +39,9 @@ public class Ejercicio7{
             case 'S':
                 System.out.println("Sobresaliente.");
                 break;
+            default:
+                System.out.println("La calificación introducida no es válida.");
+                break;
         } */
 
         sc.close();
