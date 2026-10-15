@@ -4,7 +4,7 @@
 Realiza el ordinograma o el pseudocódigo y la codificación en Java de los siguientes ejercicios:
 
 1.	Algoritmo que lee dos números y nos dice cuál es el mayor o si son iguales. | [[PRG2_1_Xukai]] | [[PRG2_1_Itzel]] | [[PRG2_1_David]] | [[PRG2_1_Diego]] | [[PRG2_1_Valeska]]
-2.	Algoritmo que lee tres números distintos y nos dice cuál de ellos es el mayor. | [[PRG2_2_Xukai]] | [[PRG2_2_Itzel]] | [[PRG2_2_David]] | [[PRG2_2_Diego]]
+2.	Algoritmo que lee tres números distintos y nos dice cuál de ellos es el mayor. | [[PRG2_2_Xukai]] | [[PRG2_2_Itzel]] | [[PRG2_2_David]] | [[PRG2_2_Diego]] | [[PRG2_2_Valeska]]
 3.	Algoritmo que lee tres números cualesquiera y los escribe ordenados de forma ascendente. | [[PRG2_3_Xukai]] | [[PRG2_3_Itzel]] | [[PRG2_3_David]] | [[PRG2_3_Diego]]
 4.	Algoritmo que lee una calificación numérica entre 0 y 10 y la transforma en calificación alfabética, escribiendo el resultado. | [[PRG2_4_Xukai]] | [[PRG2_4_Itzel]] | [[PRG2_4_David]] | [[PRG2_4_Diego]]
 5.	Algoritmo que lee tres números cualesquiera y nos indica todas sus relaciones de igualdad. | [[PRG2_5_Itzel]] |
