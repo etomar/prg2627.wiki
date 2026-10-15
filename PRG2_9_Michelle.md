@@ -1,7 +1,7 @@
 ````java
 import java.util.Scanner;
 
-public class PRG2_2
+public class PRG2_9
 {
     private static Scanner sc = new Scanner(System.in);
 
