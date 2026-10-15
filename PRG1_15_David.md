@@ -17,7 +17,7 @@ public class PRG1_15_David
 
     Scanner tec = new Scanner(System.in);
 
-    System.out.print("Introduce un carácter: ");
+    System.out.print("Introduce un caracter: ");
     caracter = tec.next().charAt(0);
 
     int asciiDecimal = (int) caracter;
