@@ -1,3 +1,5 @@
+```java
+
 import java.util.Scanner;
 
 public class PRG1_11_David
