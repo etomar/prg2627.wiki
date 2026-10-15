@@ -11,7 +11,7 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 6.	Algoritmo que recibe como datos de entrada una hora expresada en horas, minutos y segundos que nos calcula y escribe la hora, minutos y segundos que serán, transcurrido un segundo. | [[PRG2_6_Ismael]] | [[PRG2_6_MarcosH]]
 7.	Acepta un carácter inicial de una calificación (I, s, B, N, S) y muestra el mensaje alfabético de la nota correspondiente (Insuficiente, suficiente, Bien, ...). [[PRG2_7_Xukai]]
 8.	Acepta un número entero por teclado, y muestra un mensaje indicando si el número es positivo, negativo o nulo. | [[PRG2_8_David]] | [[PRG2_8_Andrei]] |
-9.	Acepta un número entero por teclado, y muestra por pantalla su valor absoluto. [[PRG2_9_Xukai]]
+9.	Acepta un número entero por teclado, y muestra por pantalla su valor absoluto. [[PRG2_9_Xukai]] | [[PRG2_9_MarcosH]]
 10.	Acepta 4 números por teclado y muestra el mayor por pantalla. | [[PRG2_10_David]] |
 11.	Acepta fecha en formato numérico y muestra por pantalla el mes en formato alfabético (Enero, Febrero,...).
 12.	Acepta la fecha en formato numérico (dd, mm y aaaa) y muestra por pantalla un mensaje si la fecha es o no correcta. Un año es bisiesto si es divisible entre 4 pero no entre 100, excepto aquellos años que son divisibles entre 400, que sí son bisiestos.
