@@ -7,7 +7,7 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 2.	Algoritmo que lee tres números distintos y nos dice cuál de ellos es el mayor. | [[PRG2_2_Xukai]] | [[PRG2_2_Itzel]] | [[PRG2_2_David]] | [[PRG2_2_Diego]] | [[PRG2_2_Valeska]] | [[PRG2_2_Alejandro]] | [[PRG2_2_Ismael]] | [[PRG2_2_MarcosH]] | [[PRG2_2_Michelle]]
 3.	Algoritmo que lee tres números cualesquiera y los escribe ordenados de forma ascendente. | [[PRG2_3_Xukai]] | [[PRG2_3_Itzel]] | [[PRG2_3_David]] | [[PRG2_3_Diego]] | [[PRG2_3_Alejandro]] | [[PRG2_3_Ismael]] | [[PRG2_3_MarcosH]]
 4.	Algoritmo que lee una calificación numérica entre 0 y 10 y la transforma en calificación alfabética, escribiendo el resultado. | [[PRG2_4_Xukai]] | [[PRG2_4_Itzel]] | [[PRG2_4_David]] | [[PRG2_4_Diego]] | [[PRG2_4_Ismael]] | [[PRG2_4_MarcosH]] | [[PRG2_4_Alejandro]]
-5.	Algoritmo que lee tres números cualesquiera y nos indica todas sus relaciones de igualdad. | [[PRG2_5_Itzel]] | [[PRG2_5_Ismael]] | [[PRG2_5_Xukai]] | [[PRG2_5_Diego]]
+5.	Algoritmo que lee tres números cualesquiera y nos indica todas sus relaciones de igualdad. | [[PRG2_5_Itzel]] | [[PRG2_5_Ismael]] | [[PRG2_5_Xukai]] | [[PRG2_5_Diego]] | [[PRG2_5_MarcosH]]
 6.	Algoritmo que recibe como datos de entrada una hora expresada en horas, minutos y segundos que nos calcula y escribe la hora, minutos y segundos que serán, transcurrido un segundo. | [[PRG2_6_Ismael]]
 7.	Acepta un carácter inicial de una calificación (I, s, B, N, S) y muestra el mensaje alfabético de la nota correspondiente (Insuficiente, suficiente, Bien, ...). [[PRG2_7_Xukai]]
 8.	Acepta un número entero por teclado, y muestra un mensaje indicando si el número es positivo, negativo o nulo. | [[PRG2_8_David]] |
