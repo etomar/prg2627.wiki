@@ -1,6 +1,4 @@
-¨¨¨¨
-// Autor: jackson
-// Acepta un número entero y muestra por pantalla el número par (mayor) más próximo.
+´´´´ java
 
 import java.util.Scanner;
 
@@ -20,4 +18,4 @@ public class Eje1_5 {
         tec.close();
     }
 }
-¨¨¨¨
+´´´´
