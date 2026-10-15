@@ -10,7 +10,7 @@ public class Ejercicio9 {
         n = sc.nextInt();
 
         if (n < 0) {
-            n = n * -1;
+            n = n * -1; // n = -n
         }
 
         System.out.println("El valor absoluto es: " + n);
