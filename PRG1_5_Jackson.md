@@ -1,4 +1,4 @@
-´´´´ java
+```java
 
 import java.util.Scanner;
 
@@ -18,4 +18,4 @@ public class Eje1_5 {
         tec.close();
     }
 }
-´´´´
+```
