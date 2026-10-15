@@ -1,4 +1,9 @@
 ```Java
+/*
+Autora:Alejandro
+Fecha:14/10/26
+
+*/
 import java.util.Scanner;
 
 public class prg2_ej1 {
