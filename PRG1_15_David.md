@@ -12,7 +12,7 @@ public class PRG1_15_David
 
     char caracter;
 
-    // Programa y logica
+    // Programa
 
     Scanner tec = new Scanner(System.in);
 
