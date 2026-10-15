@@ -1,6 +1,6 @@
 ```Java
 /*
-Autora:Alejandro
+Autor:Alejandro
 Fecha:14/10/26
 Algoritmo que lee dos números y nos dice cuál es el mayor o si son iguales
 */
