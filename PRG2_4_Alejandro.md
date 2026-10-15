@@ -1,4 +1,9 @@
 ```Java
+/*
+Autor:Alejandro
+Fecha:14/10/26
+Algoritmo que lee una calificación numérica entre 0 y 10 y la transforma en calificación alfabética, escribiendo el resultado.
+*/
 import java.util.Scanner;
 
 public class prg2_ej4 {
