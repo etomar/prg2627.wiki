@@ -5,12 +5,9 @@ public class Inv{
         int a, b, c, d, e, inv;
         boolean t;
 
+        Scanner in = new Scanner(System.in);
           
         System.out.println("dame un número de 4 dígitos: ");
-
-        Scanner in = new Scanner(System.in);
-        
-
 
         a = in.nextInt();
         b = a % 10 * 1000;
