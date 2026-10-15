@@ -3,17 +3,17 @@ import java.util.Scanner;
 
 public class HorasMinSec {
      public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+        Scanner tec = new Scanner(System.in);
         int horas, minutos, segundos;
 
         System.out.print("Introduce las horas: ");
-         horas = sc.nextInt();
+         horas = tec.nextInt();
 
         System.out.print("Introduce los minutos: ");
-         minutos = sc.nextInt();
+         minutos = tec.nextInt();
 
         System.out.print("Introduce los segundos: ");
-         segundos = sc.nextInt();
+         segundos = tec.nextInt();
 
         // Sumamos un segundo
         segundos++;
@@ -38,7 +38,7 @@ public class HorasMinSec {
         System.out.println("La hora después de un segundo será: "
                 + horas + ":" + minutos + ":" + segundos);
 
-        sc.close();
+        tec.close();
     }
 }
 ```
