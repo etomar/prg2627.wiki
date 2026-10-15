@@ -14,7 +14,7 @@ double resultado2 = tec.nextDouble();
 System.out.println("introduce el tercer resultado:");
 double resultado3 = tec.nextDouble();
 
-System.out.println("la suma de los 3 es igual a : "+((nota+nota+nota3)/3));
+System.out.println("la suma de los 3 es igual a : "+((resultado1+resultado2+resultado3)/3));
 
 
     }
