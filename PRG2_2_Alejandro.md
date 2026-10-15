@@ -2,7 +2,7 @@
 /*
 Autor:Alejandro
 Fecha:14/10/26
-
+Algoritmo que lee tres números distintos y nos dice cuál de ellos es el mayor.
 */
 import java.util.Scanner;
 
