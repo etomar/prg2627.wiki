@@ -55,6 +55,7 @@ public class PRG2_12_David
             else
                 System.out.println("La fecha introducida es: " + dia + "/" + mes + "/" + año);
         }
+
         else
             System.out.println("La fecha introducida es: " + dia + "/" + mes + "/" + año);
 
