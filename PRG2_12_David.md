@@ -15,13 +15,13 @@ public class PRG2_12_David
 
     Scanner input = new Scanner(System.in);
 
-    System.out.print("Ingrese el día: ");
+    System.out.println("Ingrese el día: ");
     dia = input.nextInt();
 
-    System.out.print("Ingrese el mes en formato numérico: ");
+    System.out.println("Ingrese el mes en formato numérico: ");
     mes = input.nextInt();
 
-    System.out.print("Ingrese el año: ");
+    System.out.println("Ingrese el año: ");
     año = input.nextInt();
 
 
