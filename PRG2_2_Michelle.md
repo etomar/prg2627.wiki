@@ -34,4 +34,3 @@ public class PRG2_2
         }
     }
 }
-````
