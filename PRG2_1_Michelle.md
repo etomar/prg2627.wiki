@@ -1,4 +1,5 @@
-´´´´java 
+````java 
+
 import java.util.Scanner;
 
 public class PRG2_1
@@ -31,4 +32,4 @@ public class PRG2_1
         }
     }
 }
-´´´´
+````
