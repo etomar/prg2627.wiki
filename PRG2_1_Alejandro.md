@@ -1,4 +1,4 @@
-´´´Java
+```Java
 import java.util.Scanner;
 
 public class prg2_ej1 {
@@ -34,4 +34,4 @@ public class prg2_ej1 {
     }
 }
 
-´´´
+```
