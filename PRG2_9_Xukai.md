@@ -13,6 +13,8 @@ public class Ejercicio9 {
             n *= -1; // n = -n
         }
 
+        // n = (n < 0) ? -n : n;
+
         System.out.println("El valor absoluto es: " + n);
 
         sc.close();
