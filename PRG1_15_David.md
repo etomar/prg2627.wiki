@@ -22,8 +22,8 @@ public class PRG1_15_David
 
     int asciiDecimal = (int) caracter;
 
-    System.out.printf("Código ASCII en Decimal: %d\n ", asciiDecimal);
-    System.out.printf("Código ASCII en Hexadecimal: %X\n", asciiDecimal);
+    System.out.printf("Código ASCII en Decimal: %d%n", asciiDecimal);
+    System.out.printf("Código ASCII en Hexadecimal: %X%n", asciiDecimal);
 
     tec.close();
     
