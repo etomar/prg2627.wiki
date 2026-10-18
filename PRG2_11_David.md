@@ -7,7 +7,9 @@ public class PRG2_11_David
     public static void main(String[] args)
     {
         // Variables
+
         int mes;
+
 
         // Programa
 
