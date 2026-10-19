@@ -17,7 +17,6 @@ public class Main {
         System.out.print("Introduce el tercer número: ");
         num3 = teclado.nextInt();
 
-        // Ordenar los números de menor a mayor
         if (num1 > num2) {
             aux = num1;
             num1 = num2;
