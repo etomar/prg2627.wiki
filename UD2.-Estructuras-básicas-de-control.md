@@ -11,7 +11,7 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 6.	Algoritmo que recibe como datos de entrada una hora expresada en horas, minutos y segundos que nos calcula y escribe la hora, minutos y segundos que serán, transcurrido un segundo. | [[PRG2_6_Ismael]] | [[PRG2_6_MarcosH]] | [[PRG2_6_Andrei]] | [[PRG2_6_David]] | [[PRG2_6_Diego]] | [[PRG2_6_Izan_Suñer]]
 7.	Acepta un carácter inicial de una calificación (I, s, B, N, S) y muestra el mensaje alfabético de la nota correspondiente (Insuficiente, suficiente, Bien, ...). [[PRG2_7_Xukai]] | [[PRG2_7_Andrei]] | [[PRG2_7_Valeska]] | [[PRG2_7_David]] | [[PRG2_7_Diego]]
 8.	Acepta un número entero por teclado, y muestra un mensaje indicando si el número es positivo, negativo o nulo. | [[PRG2_8_David]] | [[PRG2_8_Andrei]] | [[PRG2_8_Diego]]
-9.	Acepta un número entero por teclado, y muestra por pantalla su valor absoluto. [[PRG2_9_Xukai]] | [[PRG2_9_MarcosH]] | [[PRG2_9_Michelle]] | [[PRG2_9_Andrei]] | [[PRG2_9_David]] |
+9.	Acepta un número entero por teclado, y muestra por pantalla su valor absoluto. [[PRG2_9_Xukai]] | [[PRG2_9_MarcosH]] | [[PRG2_9_Michelle]] | [[PRG2_9_Andrei]] | [[PRG2_9_David]] | [[PRG2_9_Diego]]
 10.	Acepta 4 números por teclado y muestra el mayor por pantalla. | [[PRG2_10_David]] |
 11.	Acepta fecha en formato numérico y muestra por pantalla el mes en formato alfabético (Enero, Febrero,...). | [[PRG2_11_David]] | [[PRG2_11_MarcosH]] |
 12.	Acepta la fecha en formato numérico (dd, mm y aaaa) y muestra por pantalla un mensaje si la fecha es o no correcta. Un año es bisiesto si es divisible entre 4 pero no entre 100, excepto aquellos años que son divisibles entre 400, que sí son bisiestos. | [[PRG2_12_David]] | [[PRG2_12_MarcosH]] | [[PRG2_12_Ismael]]
