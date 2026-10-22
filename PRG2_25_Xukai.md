@@ -13,8 +13,10 @@ public class Ejercicio25 {
             n = sc.nextInt();
             if (n % 2 == 0) {
                 System.out.println(n + 2);
+                System.out.println(n - 1);
             } else {
                 System.out.println(n + 1);
+                System.out.println(n - 2);
             }
             if (n % 2 == 0) {
                 System.out.println(n - 1);
