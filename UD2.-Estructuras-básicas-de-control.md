@@ -27,7 +27,7 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 22.	Algoritmo que lee un número entero y positivo N y escribe los N primeros términos de la sucesión de Fibonacci. La sucesión se caracteriza porque cada término es igual a la suma de sus dos anteriores, a0=1; a1=1; an=an-1 + an-2
 23.	Acepta 100 números y muestra cuantos de dichos números son iguales, menores o mayores que 0.
 24.	Acepta un número entero (validando que no sea negativo) y muestra cuantos dígitos tiene.[[PRG2_24_Diego]] | [[PRG2_24_MarcosH]]
-25.	Acepta 10 enteros y muestra el par mayor y el impar menor. [[PRG2_25_Xukai]]
+25.	Acepta 10 enteros y muestra el par mayor y el impar menor. [[PRG2_25_Xukai]] | [[PRG2_25_Álvaro]]
 26.	Acepta texto(que termina con un punto) y muestra los siguientes datos: número de caracteres, número de palabras y de frases(separadas por punto y coma), número de palabras por frase.
 27.	Realiza el juego del Master Mind(indica los muertos y heridos de cada tirada) con 2 caracteres y 2 intentos.
 28.	Acepta una serie de notas (finalizando con una negativa) y calcula la media.
