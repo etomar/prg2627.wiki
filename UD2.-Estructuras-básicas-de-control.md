@@ -30,7 +30,7 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 25.	Acepta 10 enteros y muestra el par mayor y el impar menor. [[PRG2_25_Xukai]] | [[PRG2_25_Miguel]] | [[PRG2_25_Álvaro]] | [[PRG2_25_MarcosH]] | [[PRG2_25_Michelle]] |
 26.	Acepta texto(que termina con un punto) y muestra los siguientes datos: número de caracteres, número de palabras y de frases(separadas por punto y coma), número de palabras por frase.
 27.	Realiza el juego del Master Mind(indica los muertos y heridos de cada tirada) con 2 caracteres y 2 intentos.
-28.	Acepta una serie de notas (finalizando con una negativa) y calcula la media.
+28.	Acepta una serie de notas (finalizando con una negativa) y calcula la media. [[PRG2_28_MarcosH]]
 29.	Acepta la temperatura de 10 días, 5 por día, indicando cuantos días la temperatura media fue < 0.
 30.	Acepta un número entero y comprueba si es primo o no.
 31.	En un determinado comercio se realiza un descuento dependiendo del precio de cada producto. Si el precio es inferior a 6 euros, no se hace descuento; si es mayor o igual a 6 euros y menos que 60 euros, se hace un 5 por 100 de descuento, y si es mayor o igual a 60 euros, se hace un 10 por 100 de descuento. Hacer el algoritmo que lee el precio de un producto y nos calcula y escribe su precio final.
