@@ -18,11 +18,6 @@ public class Ejercicio25 {
                 System.out.println(n + 1);
                 System.out.println(n - 2);
             }
-            if (n % 2 == 0) {
-                System.out.println(n - 1);
-            } else {
-                System.out.println(n - 2);
-            }
         }
 
         sc.close();
