@@ -1,0 +1,30 @@
+```Java
+import java.util.Scanner;
+
+public class Ejercicio25 {
+    public static void main(String[] args) {
+        int cont = 0;
+        int num = 0, max = Integer.MIN_VALUE, min = Integer.MAX_VALUE;
+        Scanner sc = new Scanner(System.in);
+
+        while (cont < 10) {
+            System.out.println("Dame un numero");
+            num = sc.nextInt();
+            cont++;
+            if (num % 2 != 0){
+                if (num < min)
+                    min = num;
+                System.out.println("Impar");
+            }
+            else {
+                if (num > max)
+                    max = num;
+                System.out.println("Par");
+            }
+            
+        }
+        System.out.println("El par más mayor es " + max + " y el impar menor es " + min);
+        sc.close();
+    }
+}
+```
