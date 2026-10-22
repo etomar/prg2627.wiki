@@ -5,7 +5,8 @@ public class PRG2_25
 {
     private static Scanner sc = new Scanner(System.in);
     public static void main(String[] args)
- int numero = 0, contador = 0;
+
+        int numero = 0, contador = 0;
         int parMayor = Integer.MIN_VALUE;
         int imparMenor = Integer.MAX_VALUE;
 
