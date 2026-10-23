@@ -1,7 +1,7 @@
 ```java
 // Nombre: Andrei Anton Veres
 // Fecha: 23/10/2026
-// Descripción: no se
+// Descripción: Acepta 10 enteros y muestra el par mayor y el impar menor.
 
         int num, contador, max, min;
         num = 0;
