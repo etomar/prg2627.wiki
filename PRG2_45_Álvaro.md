@@ -1,3 +1,4 @@
+```java
 import java.util.Scanner;
 public class Ejercicio45{
     public static void main(String[]args){
@@ -18,3 +19,4 @@ public class Ejercicio45{
 
     }
 }
+```
