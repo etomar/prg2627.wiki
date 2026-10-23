@@ -23,7 +23,7 @@ public class PRG2_28 {
             media = suma / cont;
             System.out.println("La media es: " + media);
         } else {
-            System.out.println("No se hay notas");
+            System.out.println("No hay notas");
         }
 
         tec.close();
