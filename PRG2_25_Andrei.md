@@ -29,6 +29,7 @@
         System.out.println("El par mayor es: " + max);
         System.out.println("El impar menor es: " + min);
 
+        // [ FOR ]
         for (contador = 0; contador < 10; contador++) {
             System.out.println("Dame un numero: ");
             num = tec.nextInt();
