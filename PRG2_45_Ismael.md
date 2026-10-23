@@ -1,7 +1,7 @@
 ```java
 import java.util.Scanner;
 
-public class tablasdemultiplicar {
+public class PRG2_45_Ismael {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
