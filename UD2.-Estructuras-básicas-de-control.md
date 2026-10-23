@@ -48,7 +48,7 @@ _________________________________________________________________________
 42.	Algoritmo que calcula e imprime los números perfectos menores que 1000. (Un número es perfecto si la suma de sus divisores, excepto él mismo, es igual al propio número.)
 43.	Algoritmo que calcula el máximo común divisor de dos números enteros positivos por el algoritmo de Euclides.
 44.	Algoritmo que determina si dos números enteros positivos son amigos. (Dos números son amigos si la suma de los divisores del primero, excepto él mismo, es igual al segundo, y viceversa.)
-45.	Algoritmo que lee un número entero positivo N e imprime su tabla de multiplicar. | [[PRG2_45_Álvaro]] | [[PRG2_45_Diego]] | [[PRG2_45_Ismael]] [[PRG_45_Miguel]]
+45.	Algoritmo que lee un número entero positivo N e imprime su tabla de multiplicar. | [[PRG2_45_Álvaro]] | [[PRG2_45_Diego]] | [[PRG2_45_Ismael]] |[[PRG_45_Miguel]]
 46.	Algoritmo que lee un número entero y positivo N y escribe la lista de sus divisores.
 47.	Algoritmo que lee un número entero y positivo N y calcula y escribe la suma de sus divisores.
 48.	Programa que lee una frase en una línea y cuenta su número de vocales.
