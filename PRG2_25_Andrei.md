@@ -3,8 +3,46 @@
 // Fecha: 23/10/2026
 // Descripción: no se
 
-// [ WHILE ]
+        int num, contador, max, min;
+        num = 0;
+        contador = 0;
+        max = Integer.MIN_VALUE;
+        min = Integer.MAX_VALUE;
 
+        //[ WHILE ]
+        while (contador < 10) {
+            System.out.println("Dame un numero: ");
+            num = tec.nextInt();
 
-// [ FOR ]
+            if (num % 2 == 0) {
+                if (contador == 0 || num > max) {
+                    max = num;
+                }
+            } else {
+                if (contador == 0 || num < min) {
+                    min = num;
+                }
+            }
+            contador++;
+        }
+
+        System.out.println("El par mayor es: " + max);
+        System.out.println("El impar menor es: " + min);
+
+        for (contador = 0; contador < 10; contador++) {
+            System.out.println("Dame un numero: ");
+            num = tec.nextInt();
+
+            if (num % 2 == 0) {
+                if (contador == 0 || num > max) {
+                    max = num;
+                } else {
+                    if (contador == 0 || num < min) {
+                        min = num;
+                    }
+                }
+            }
+            System.out.println("El par mayor es: " + max);
+            System.out.println("El impar menor es: " + min);
+        }
 ```
