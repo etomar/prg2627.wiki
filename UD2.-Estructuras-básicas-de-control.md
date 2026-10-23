@@ -19,7 +19,7 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 14.	Acepta 5 caracteres que forman una palabra y comprueba si es palíndroma. (Ej.: SACAS) | [[PRG2_14_MarcosH]] | [[PRG2_14_Héctor]]
 15.	Acepta las notas de tres evaluaciones y calcula la media si están todas aprobadas. Si tiene una suspendida, se pide la nota de recuperación y si esta es 5, 6 o 7 su nota final es un 5, y si es 8, 9 o 10 la nota final es un 6, en otro caso será un 4. Si ha suspendido más de una evaluación se le pide la nota de suficiencia que es la nota final.[[PRG2_15_Héctor]]
 16.	Acepta 10 números enteros y muestra su suma. [[PRG2_16_Héctor]]
-17.	Muestra por pantalla la suma de los 50 primeros naturales, empezando desde el 0.
+17.	Muestra por pantalla la suma de los 50 primeros naturales, empezando desde el 0.[[PRG2_17_Héctor]]
 18.	Multiplica 2 números enteros aceptados por teclado, mediante sumas sucesivas.
 19.	Multiplica 2 números enteros aceptados por teclado, mediante sumas sucesivas, optimizando proceso.
 20.	Calcula la potencia de 2 números aceptados por teclado mediante productos.
