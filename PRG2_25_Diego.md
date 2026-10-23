@@ -6,7 +6,7 @@ public class Ejercicio25 {
 
         int num1, contador, par_max, impar_min;
         num1 = 0;
-        contador = 0;
+        //contador = 0;
         par_max = -9999;
         impar_min = 9999;
 
@@ -24,7 +24,7 @@ public class Ejercicio25 {
             }
         }
     */
-
+    /* //Version completa con While
         while (contador < 10) {
                     num1 = dato.nextInt();
                     contador++;
@@ -44,6 +44,27 @@ public class Ejercicio25 {
                             }
                         }
                 }
+        */
+            for (contador = 0; contador < 10; contador++) {
+                        num1 = dato.nextInt();
+
+                        if (num1 % 2 > 0){
+                            System.out.println("Es impar");
+
+                            if (num1 < impar_min){
+                                impar_min = num1;
+                            }
+                        }
+                        else{
+                                System.out.println("Es par");
+                                
+                                if (num1 > par_max){
+                                par_max = num1;
+                                }
+                            }
+                    }
+
+        
         System.out.println("El numero mas mayor es " + par_max + " es el menor es " + impar_min);
 
     }
