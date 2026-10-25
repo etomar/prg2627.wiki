@@ -3,7 +3,7 @@
 
 Realiza el ordinograma o el pseudocódigo y la codificación en Java de los siguientes ejercicios:
 
-1.	Algoritmo que lee dos números y nos dice cuál es el mayor o si son iguales. | [[PRG2_1_Xukai]] | [[PRG2_1_Itzel]] | [[PRG2_1_David]] | [[PRG2_1_Diego]] | [[PRG2_1_Valeska]] | [[PRG2_1_Alejandro]] | [[PRG2_1_MarcosH]] | [[PRG2_1_Ismael]] | [[PRG2_1_Michelle]]
+1.	Algoritmo que lee dos números y nos dice cuál es el mayor o si son iguales. | [[PRG2_1_Xukai]] | [[PRG2_1_Itzel]] | [[PRG2_1_David]] | [[PRG2_1_Diego]] | [[PRG2_1_Valeska]] | [[PRG2_1_Alejandro]] | [[PRG2_1_MarcosH]] | [[PRG2_1_Ismael]] | [[PRG2_1_Michelle]] | [[PRG2_1_Jashan]]
 2.	Algoritmo que lee tres números distintos y nos dice cuál de ellos es el mayor. | [[PRG2_2_Xukai]] | [[PRG2_2_Itzel]] | [[PRG2_2_David]] | [[PRG2_2_Diego]] | [[PRG2_2_Valeska]] | [[PRG2_2_Alejandro]] | [[PRG2_2_Ismael]] | [[PRG2_2_MarcosH]] | [[PRG2_2_Michelle]]
 3.	Algoritmo que lee tres números cualesquiera y los escribe ordenados de forma ascendente. | [[PRG2_3_Xukai]] | [[PRG2_3_Itzel]] | [[PRG2_3_David]] | [[PRG2_3_Diego]] | [[PRG2_3_Alejandro]] | [[PRG2_3_Ismael]] | [[PRG2_3_MarcosH]] | [[PRG2_3_Michelle]]
 4.	Algoritmo que lee una calificación numérica entre 0 y 10 y la transforma en calificación alfabética, escribiendo el resultado. | [[PRG2_4_Xukai]] | [[PRG2_4_Itzel]] | [[PRG2_4_Andrei]] | [[PRG2_4_David]] | [[PRG2_4_Diego]] | [[PRG2_4_Ismael]] | [[PRG2_4_MarcosH]] | [[PRG2_4_Alejandro]]
