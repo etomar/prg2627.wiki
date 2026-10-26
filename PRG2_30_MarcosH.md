@@ -17,10 +17,8 @@ public class Ejercicio30 {
         } else {
             for (int i = 2; i < numero; i++) {
 
-                if (numero % i == 0) {
+                if (numero % i == 0) 
                     primo = false;
-                    break; //Este break juraría que no es necesario, pero haría la comprobación entera en vez de detenerse una vez llegue a este punto y lo supere
-                }
             }
         }
 
