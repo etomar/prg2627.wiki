@@ -14,8 +14,8 @@
 
         //[ WHILE ]
 
-        while (contador < TOTAL) {
-            System.out.print("Introduce un entero (" + (contador + 1) + "/" + TOTAL + "): ");
+               while (contador < total) {
+            System.out.print("Introduce un entero (" + (contador + 1) + "/" + total + "): ");
             int num = tec.nextInt();
 
             if (num % 2 == 0) {
