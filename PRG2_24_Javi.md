@@ -3,12 +3,15 @@
 import java.util.Scanner;
 
 public class PRG2_24_Javi {
+
     public static void main(String[] args) {
+
 int numero, digitos=0;
 
 Scanner tec = new Scanner(System.in);
 
 System.out.println("Dame un número entero:");
+
 numero = tec.nextInt();
 
 while (numero<0) {
