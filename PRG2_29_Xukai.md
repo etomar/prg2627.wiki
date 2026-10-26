@@ -1,6 +1,9 @@
 ```Java
 import java.util.Scanner;
 public class Ejercicio29 {
+
+    private static final int TOTAL_MEASUREMENTS = 5;
+
     public static void main(String[] args) {
         
         Scanner sc = new Scanner(System.in);
@@ -10,13 +13,13 @@ public class Ejercicio29 {
         for (dayCount = 1 ; dayCount <= 10 ; dayCount++) {
             totalTemp = 0;
             System.out.println("--------------- DÍA " + dayCount + "-------------------");
-            for (measurement = 1 ; measurement <= 5 ; measurement++) {
+            for (measurement = 1 ; measurement <= TOTAL_MEASUREMENTS ; measurement++) {
                 System.out.print("Introduce la temperatura: ");
                 temp = sc.nextDouble();
                 totalTemp += temp;
             }
 
-            averageTemp = totalTemp / 5;
+            averageTemp = totalTemp / TOTAL_MEASUREMENTS;
 
             if (averageTemp < 0) {
                 coldDayCount++;
