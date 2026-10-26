@@ -15,7 +15,7 @@ public class PRG2_45_David
 
         Scanner tec = new Scanner(System.in);
 
-        System.out.println("Dame un valor positivo: ");
+        System.out.println("Dame un valor positivo para realizar su tabla de multiplicar: ");
         n = tec.nextInt();
 
         
