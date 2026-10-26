@@ -2,7 +2,7 @@
 
 import java.util.Scanner;
 
-public class ejerciciosjava {
+public class PRG2_7_Ismael {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
