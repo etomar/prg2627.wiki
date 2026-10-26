@@ -9,9 +9,37 @@ public class Ejercicio29 {
         System.out.println("Su temperatura media es " + dia);
     }
 
+    public static void resumen(float dia1, float dia2, float dia3, float dia4, float dia5, float dia6, float dia7, float dia8, float dia9, float dia10) {
+        float temperaturaMedia = dia1 + dia2 + dia3 + dia4 + dia5 + dia6 + dia7 + dia8 + dia9 + dia10;
+        int diasBajo0 = 0;
+        System.out.println("La temperatura media de los 10 días es " + temperaturaMedia);
+        
+        if (dia1 < 0) diasBajo0++;
+        if (dia2 < 0) diasBajo0++;
+        if (dia3 < 0) diasBajo0++;
+        if (dia4 < 0) diasBajo0++;
+        if (dia5 < 0) diasBajo0++;
+        if (dia6 < 0) diasBajo0++;
+        if (dia7 < 0) diasBajo0++;
+        if (dia8 < 0) diasBajo0++;
+        if (dia9 < 0) diasBajo0++;
+        if (dia10 < 0) diasBajo0++;
+        System.out.println((diasBajo0 <= 1 ? "Ha habido " : "Han habido ") + diasBajo0 + (diasBajo0 <= 1 ? " día " : " días ") + " bajo cero en estos 10 días");
+    }
+
     public static void main(String[] args) {
         Scanner lector = new Scanner(System.in);
-        float dia1, dia2, dia3, dia4, dia5, dia6, dia7, dia8, dia9, dia10, temperatura;
+        float dia1 = 0;
+        float dia2 = 0; 
+        float dia3 = 0;
+        float dia4 = 0;
+        float dia5 = 0;
+        float dia6 = 0;
+        float dia7 = 0;
+        float dia8 = 0;
+        float dia9 = 0;
+        float dia10 = 0;
+        float temperatura;
 
         float temp1, temp2, temp3, temp4, temp5;
         for (int i = 1; i <= 10; i++) {
@@ -69,6 +97,7 @@ public class Ejercicio29 {
                 menor0(dia10, i);
             }
         }
+        resumen(dia1, dia2, dia3, dia4, dia5, dia6, dia7, dia8, dia9, dia10);
 
         lector.close();
     }
