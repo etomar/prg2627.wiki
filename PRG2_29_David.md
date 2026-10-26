@@ -10,12 +10,14 @@ public class PRG2_29_David
     public static void main(String[] args)
     {
         // Variables
+
         double temperatura;
         double media;
         int negativa = 0;
 
 
         // Programa
+
         Scanner tec = new Scanner(System.in);
 
         for (int dia = 1; dia <= DIAS; dia++)
