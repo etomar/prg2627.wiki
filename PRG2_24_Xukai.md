@@ -1,24 +1,25 @@
 ```Java
 import java.util.Scanner;
-public class ContarDigitos {
+public class Ejercicio24 {
     public static void main(String[] args) {
+
         Scanner sc = new Scanner(System.in);
-        int numero, digitos = 0;
+        int n, digitos = 0;
 
         System.out.print("Introduce un número entero (positivo): ");
-        numero = sc.nextInt();
+        n = sc.nextInt();
 
-        while (numero < 0) {
+        while (n < 0) {
             System.out.print("Error. Introduce un número no negativo: ");
-            numero = sc.nextInt();
+            n = sc.nextInt();
         }
 
-        if (numero == 0) {
+        if (n == 0) {
             digitos = 1;
         } else {
-            while (numero > 0) {
+            while (n > 0) {
                 digitos++;
-                numero = numero / 10;
+                n = n / 10;
             }
         }
 
