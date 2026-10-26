@@ -10,7 +10,7 @@ public class Ejercicio24 {
         n = sc.nextInt();
 
         while (n < 0) {
-            System.out.print("Error. Introduce un número no negativo: ");
+            System.out.print("Error. Introduce un número positivo: ");
             n = sc.nextInt();
         }
 
