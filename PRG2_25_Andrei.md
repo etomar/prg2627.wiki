@@ -49,20 +49,6 @@
     }
 }
         // [ FOR ]
-        for (contador = 0; contador < 10; contador++) {
-            System.out.println("Dame un numero: ");
-            num = tec.nextInt();
-
-            if (num % 2 == 0) {
-                if (contador == 0 || num > max) {
-                    max = num;
-                } else {
-                    if (contador == 0 || num < min) {
-                        min = num;
-                    }
-                }
-            }
-            System.out.println("El par mayor es: " + max);
-            System.out.println("El impar menor es: " + min);
+        
         }
 ```
