@@ -20,7 +20,7 @@ public class Ejercicio45 {
         
         for(num = 1; num <= 10; num++){
             System.out.println("-------------------------------------");
-            for (int i = 0; i <= 10; i++){
+            for (int i = 1; i <= 10; i++){
                 mult = num * i;
                 System.out.println(num + " x " + i + " = " + mult);
             }
