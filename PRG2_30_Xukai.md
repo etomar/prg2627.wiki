@@ -18,8 +18,9 @@ public class Ejercicio30 {
             while (divisor < n && isPrime) {
                 if (n % divisor == 0) {
                     isPrime = false;
+                } else {
+                    divisor++;
                 }
-                divisor++;
             }
         }
 
