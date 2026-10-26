@@ -68,7 +68,6 @@ private static void Ejercicio15() {
     int notaFinal;
     
     if (suspendidas == 0) {
-        // Todas aprobadas: calcula la media
         notaFinal = suma / 3;
         System.out.println("Todas las notas están aprobadas. Nota final: " + notaFinal);
         
@@ -88,7 +87,6 @@ private static void Ejercicio15() {
         System.out.println("Nota final: " + notaFinal);
         
     } else {
-        // Más de una suspendida: pide nota de suficiencia
         int e4;
         System.out.print("Introduce la nota de suficiencia: ");
         e4 = tec.nextInt();
