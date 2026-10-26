@@ -48,3 +48,52 @@ private static void Ejercicio15() {
         System.out.println("Nota final: " + notaFinal);
     }
 }
+//*********************************************FOR********************************************************************
+private static void Ejercicio15() {
+    int suspendidas = 0;
+    int suma = 0;
+    int nota;
+    
+  
+    for (int i = 1; i <= 3; i++) {
+        System.out.print("Introduce la nota de la " + i + "ª evaluación: ");
+        nota = tec.nextInt();
+        suma += nota;
+        
+        if (nota < 5) {
+            suspendidas++;
+        }
+    }
+    
+    int notaFinal;
+    
+    if (suspendidas == 0) {
+        // Todas aprobadas: calcula la media
+        notaFinal = suma / 3;
+        System.out.println("Todas las notas están aprobadas. Nota final: " + notaFinal);
+        
+    } else if (suspendidas == 1) {
+        
+        int e4;
+        System.out.print("Introduce la nota de recuperación: ");
+        e4 = tec.nextInt();
+        
+        if (e4 >= 5 && e4 <= 7) {
+            notaFinal = 5;
+        } else if (e4 >= 8 && e4 <= 10) {
+            notaFinal = 6;
+        } else {
+            notaFinal = 4;
+        }
+        System.out.println("Nota final: " + notaFinal);
+        
+    } else {
+        // Más de una suspendida: pide nota de suficiencia
+        int e4;
+        System.out.print("Introduce la nota de suficiencia: ");
+        e4 = tec.nextInt();
+        
+        notaFinal = e4;
+        System.out.println("Nota final: " + notaFinal);
+    }
+}
