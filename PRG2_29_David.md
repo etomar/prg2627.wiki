@@ -14,6 +14,7 @@ public class PRG2_29_David
         double media;
         int negativa = 0;
 
+
         // Programa
         Scanner tec = new Scanner(System.in);
 
