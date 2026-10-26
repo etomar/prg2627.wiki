@@ -21,10 +21,10 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 16.	Acepta 10 números enteros y muestra su suma. [[PRG2_16_Héctor]] | [[PRG2_16_Itzel]] | [[PRG2_16_David]] |
 17.	Muestra por pantalla la suma de los 50 primeros naturales, empezando desde el 0.[[PRG2_17_Héctor]]| [[PRG2_17_Itzel]]
 18.	Multiplica 2 números enteros aceptados por teclado, mediante sumas sucesivas. [[PRG2_18_Héctor]]| [[PRG2_18_Itzel]]
-19.	Multiplica 2 números enteros aceptados por teclado, mediante sumas sucesivas, optimizando proceso.
-20.	Calcula la potencia de 2 números aceptados por teclado mediante productos.
-21.	Calcula el cociente de 2 números enteros aceptados por teclado mediante restas sucesivas.
-22.	Algoritmo que lee un número entero y positivo N y escribe los N primeros términos de la sucesión de Fibonacci. La sucesión se caracteriza porque cada término es igual a la suma de sus dos anteriores, a0=1; a1=1; an=an-1 + an-2
+19.	Multiplica 2 números enteros aceptados por teclado, mediante sumas sucesivas, optimizando proceso.[[PRG2_19_Itzel]]|
+20.	Calcula la potencia de 2 números aceptados por teclado mediante productos.[[PRG2_20_Itzel]]|
+21.	Calcula el cociente de 2 números enteros aceptados por teclado mediante restas sucesivas.[[PRG2_21_Itzel]]|
+22.	Algoritmo que lee un número entero y positivo N y escribe los N primeros términos de la sucesión de Fibonacci. La sucesión se caracteriza porque cada término es igual a la suma de sus dos anteriores, a0=1; a1=1; an=an-1 + an-2.[[PRG2_22_Itzel]]|
 23.	Acepta 100 números y muestra cuantos de dichos números son iguales, menores o mayores que 0.
 24.	Acepta un número entero (validando que no sea negativo) y muestra cuantos dígitos tiene.[[PRG2_24_Diego]] | [[PRG2_24_MarcosH]] | [[PRG2_24_Alejandro]] | [[PRG2_24_Javi]] | [[PRG2_24_Xukai]] | [[PRG2_24_David]] |
 25.	Acepta 10 enteros y muestra el par mayor y el impar menor. [[PRG2_25_Xukai]] | [[PRG2_25_Miguel]] | [[PRG2_25_Álvaro]] | [[PRG2_25_MarcosH]] | [[PRG2_25_Michelle]] | [[PRG2_25_Diego]] | [[PRG2_25_Andrei]]| [[PRG2_25_Itzel]] | [[PRG2_25_Ismael]] | [[PRG2_25_Javi]] | [[PRG2_25_Alejandro]] | [[PRG2_25_David]] |
