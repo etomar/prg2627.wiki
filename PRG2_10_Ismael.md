@@ -2,7 +2,7 @@
 
 import java.util.Scanner;
 
-public class PRG2_101_Ismael {
+public class PRG2_10_Ismael {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
 
