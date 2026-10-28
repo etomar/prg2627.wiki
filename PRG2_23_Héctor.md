@@ -4,9 +4,7 @@ import java.util.Scanner;
 public class Ejercicio23 {
     public static void main(String[] args) {
         Scanner lector = new Scanner(System.in);
-        int mayor0 = 0;
-        int menor0 = 0;
-        int igual0 = 0;
+        int mayor0 = 0, menor0 = 0, int igual0 = 0;
 
         int numeroActual;
         
