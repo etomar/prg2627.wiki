@@ -25,7 +25,7 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 20.	Calcula la potencia de 2 números aceptados por teclado mediante productos.[[PRG2_20_Itzel]]|
 21.	Calcula el cociente de 2 números enteros aceptados por teclado mediante restas sucesivas.[[PRG2_21_Itzel]]|
 22.	Algoritmo que lee un número entero y positivo N y escribe los N primeros términos de la sucesión de Fibonacci. La sucesión se caracteriza porque cada término es igual a la suma de sus dos anteriores, a0=1; a1=1; an=an-1 + an-2.[[PRG2_22_Itzel]]|
-23.	Acepta 100 números y muestra cuantos de dichos números son iguales, menores o mayores que 0.[[PRG2_23_Itzel]]|
+23.	Acepta 100 números y muestra cuantos de dichos números son iguales, menores o mayores que 0.[[PRG2_23_Itzel]]| [[PRG2_23_Héctor]]
 24.	Acepta un número entero (validando que no sea negativo) y muestra cuantos dígitos tiene.[[PRG2_24_Diego]] | [[PRG2_24_MarcosH]] | [[PRG2_24_Alejandro]] | [[PRG2_24_Javi]] | [[PRG2_24_Xukai]] | [[PRG2_24_David]] |[[PRG2_24_Itzel]]|
 25.	Acepta 10 enteros y muestra el par mayor y el impar menor. [[PRG2_25_Xukai]] | [[PRG2_25_Miguel]] | [[PRG2_25_Álvaro]] | [[PRG2_25_MarcosH]] | [[PRG2_25_Michelle]] | [[PRG2_25_Diego]] | [[PRG2_25_Andrei]]| [[PRG2_25_Itzel]] | [[PRG2_25_Ismael]] | [[PRG2_25_Javi]] | [[PRG2_25_Alejandro]] | [[PRG2_25_David]] |
 26.	Acepta texto(que termina con un punto) y muestra los siguientes datos: número de caracteres, número de palabras y de frases(separadas por punto y coma), número de palabras por frase.[[PRG2_26_Itzel]]|
