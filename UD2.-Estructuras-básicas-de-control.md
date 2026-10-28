@@ -55,9 +55,11 @@ _________________________________________________________________________
 49.	Programa que obtiene e imprime la lista de interés producido y capital acumulado anualmente, por un capital inicial C, impuesto con un rédito R durante N años a interés compuesto. El interés anual obtenido se calcula mediante la fórmula:
  
 El capital se incrementa cada año con los intereses producidos en el mismo.
+
 50.	Programa que calcula e imprime el valor del número e como suma de la serie:
 1 / i! = 1/0! + 1/1! + 1 / 2! + … +1/N!
 El resultado se obtendrá con una precisión superior a un valor P, que será el dato de entrada. El programa ha de obtener y acumular sumando de la serie hasta el primero que sea inferior a P.
+
 51.	Programa que calcula el producto de dos números enteros positivos mediante el denominado “algoritmo ruso del producto”.
 Este algoritmo consiste en duplicar el primer factor y dividir (cociente entero) por 2 el segundo hasta que el segundo factor se hace 0. Cuando el segundo factor es impar se acumula el primer factor donde se va a obtener el resultado. Ejemplo:
 Primer factor	Segundo factor	Acumulador
@@ -65,23 +67,32 @@ Primer factor	Segundo factor	Acumulador
 50		3		50
 100		1		150
 200		0		150
+
 52.	Programa que lee 100 datos, compuesto cada uno de ellos por la inicial del nombre de la persona y su sueldo neto mensual, y obtiene e imprime el nombre y sueldo de la persona que más cobra y de la que menos. Si hay varias se imprime la primera que aparezca en la secuencia de entrada.
+
 53.	Programa que recibe como datos de entrada dos números enteros positivos N y M, y calcula e imprime los múltiplos de N, inferiores a M, sean capicúas.
+
 54.	Programa que lee una fecha en formato día (1 a 31), mes (1 a 12) y años (en número) y obtiene el número de orden del día en el total del año.
 Ejemplo: Si se lee 01 03 1992, se obtiene 61 de 1992.
+
 55.	Programa que lee el número de orden de un día y su año e indica de qué fecha se trata.
 Ejemplo: Si se lee 61 de 1992, se obtiene 01 03 1992.
+
 56.	Programa que lee un número N entero positivo y obtiene su descomposición factorial (sus factores primos).
 57.	Programa que lee dos números N1 y N2 enteros positivos y obtiene su mínimo común múltiplo. (Se sabe que el mínimo común múltiplo de dos números es igual a su producto N1 · N2 dividido entre su MCD).
+
 58.	Programa que lee una secuencia de calificaciones numéricas (entre 0 y 10) que termina con el valor -1 y calcula e imprime la media aritmética, el número y porcentaje de aprobados y el número y porcentaje de suspensos.
+
 59.	Programa que calcula el valor de ex según la fórmula:
   Siendo los datos de entrada X(real) y N(entero positivo).
+
 60.	Realiza un programa utilizando bucles que muestre la siguiente figura por pantalla:
 *
 **
 ***
 ****
 *****
+
 61.	Realiza un programa utilizando bucles que muestre la siguiente figura por pantalla:
       *
     ***
@@ -90,6 +101,7 @@ Ejemplo: Si se lee 61 de 1992, se obtiene 01 03 1992.
   *****
     ***
       *
+
 62.	Realiza un programa utilizando bucles que muestre la siguiente figura por pantalla:
       *
     *  *
@@ -105,20 +117,32 @@ Ejemplo: Si se lee 61 de 1992, se obtiene 01 03 1992.
 
 AMPLIACIÓN DE JERCICIOS.
 1)	Realiza un programa que calcule las soluciones reales de una ecuación de segundo grado, de la forma: ax2+bx+c=0
+
 2)	Realiza un programa que calcule el coste de una llamada telefónica de acuerdo a las siguientes premisas:
 a) Toda llamada que dure menos de tres minutos cuesta 30 céntimos.
 b) Cada minuto adicional a partir de los tres cuesta 9 céntimos.
+
 3)	Realizar un programa que pide las calificaciones de un alumno (I, s, B, N, S) y visualiza la media de estas.
+
 4)	Realiza un programa que calcule la suma de la serie 3+7+11+... hasta llegar al 1500 mediante los tres tipos de bucles estudiados.
+
 5)	Introducir dos números por teclado y mediante un menú calcular su suma, resta, multiplicación o división.
+
 6)	Desarrollar un programa que determine en un conjunto de 100 números introducidos por teclado cuántos son menores de 15, cuántos mayores de 55 y cuántos están comprendidos entre 45 y 55.
+
 7)	Imprimir todos los múltiplos de 3 que hay entre dos cantidades determinadas introducidas por teclado.
+
 8)	Escribir un programa que acepte dos números enteros n y m. Realizar un bucle hasta que se alcancen n iteraciones o hasta que el valor de m sea negativo. Cada iteración el bucle debe decrementar m dos veces y escribir el mensaje “iteración i”.
+
 9)	Realizar un programa que dada una determinada hora con el siguiente formato, HH:MM:SS, calcule la hora dentro de n minutos y m segundos.
+
 10)	Una fábrica tiene 25 empleados, que trabajan en dos turnos, mañana y tarde. Realizar un programa que calcule el salario diario de cada uno de los empleados y el total que debe pagar la empresa diariamente en este concepto, según las siguientes premisas:
 a) Hora mañana: 5 euros.
 b) Hora tarde: 6 euros.
 c) En caso de ser festivo el valor de la hora se incrementa un 25% más.
+
 11)	Introducir a través del teclado la fecha actual con el siguiente formato: DD:MM:AA. Calcular la fecha dentro de n días.
+
 12)	Escribir un programa que lea una frase y dé como resultado el número de palabras con al menos cuatro vocales diferentes. Suponer que una palabra está separada de otra por uno o más espacios en blanco y que la frase acaba con el carácter (“\n”).
+
 13)	Realizar un programa que calcule la suma de los valores comprendidos entre dos números m y n, que sean múltiplos de 5. El programa verificará que m<n. Si m>n, intercambiará estos valores.
