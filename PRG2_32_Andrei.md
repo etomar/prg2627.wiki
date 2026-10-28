@@ -1,4 +1,4 @@
-``java
+```java
         // [ IF ]
         System.out.println("Introduce el primer número: ");
         int num1 = tec.nextInt();
