@@ -1,7 +1,7 @@
 ```Java
 import java.util.Scanner;
 
-public class PRG2_02Javi {
+public class PRG2_02_Javi {
     public static void main(String[] args) {
 
         Scanner tec = new Scanner(System.in);
