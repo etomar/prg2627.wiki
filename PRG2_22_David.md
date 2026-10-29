@@ -19,13 +19,15 @@ public class PRG2_22_David
         System.out.println("Escribe la cantidad de términos de la sucesión de Fibonacci te gusaría ver (en positivo): ");
         n = tec.nextInt();
 
-        System.out.println("--------");  // Para separar el número introducido de la progresión.
+        
 
         if (n < 1)
             System.out.println("Cantidad inválida");
 
         else
         {
+            System.out.println("--------");  // Para separar el número introducido de la progresión.
+
             System.out.println(a1);
 
             if (n >= 2)
