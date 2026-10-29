@@ -49,8 +49,8 @@ _________________________________________________________________________
 43.	Algoritmo que calcula el máximo común divisor de dos números enteros positivos por el algoritmo de Euclides.
 44.	Algoritmo que determina si dos números enteros positivos son amigos. (Dos números son amigos si la suma de los divisores del primero, excepto él mismo, es igual al segundo, y viceversa.)
 45.	Algoritmo que lee un número entero positivo N e imprime su tabla de multiplicar. | [[PRG2_45_Álvaro]] | [[PRG2_45_Diego]] | [[PRG2_45_Ismael]] | [[PRG_45_Miguel]]| [[PRG2_45_Diego(2)]] | [[PRG2_45_Xukai]] | [[PRG2_45_David]] |
-46.	Algoritmo que lee un número entero y positivo N y escribe la lista de sus divisores.
-47.	Algoritmo que lee un número entero y positivo N y calcula y escribe la suma de sus divisores. [[PRG2_47_Xukai]]
+46.	Algoritmo que lee un número entero y positivo N y escribe la lista de sus divisores. [[PRG2_46_Diego]]
+47.	Algoritmo que lee un número entero y positivo N y calcula y escribe la suma de sus divisores. [[PRG2_47_Xukai]] | [[PRG2_47_Diego]]
 48.	Programa que lee una frase en una línea y cuenta su número de vocales. [[PRG2_48_Xukai]] | [[PRG2_48_MarcosH]] |
 49.	Programa que obtiene e imprime la lista de interés producido y capital acumulado anualmente, por un capital inicial C, impuesto con un rédito R durante N años a interés compuesto. El interés anual obtenido se calcula mediante la fórmula:
  
