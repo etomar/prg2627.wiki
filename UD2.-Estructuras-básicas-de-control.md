@@ -34,7 +34,7 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 29.	Acepta la temperatura de 10 días, 5 por día, indicando cuantos días la temperatura media fue < 0. [[PRG2_29_Héctor]] | [[PRG2_29_Xukai]] | [[PRG2_29_MarcosH]] | [[PRG2_29_Diego]] | [[PRG2_29_David]] |
 30.	Acepta un número entero y comprueba si es primo o no. [[PRG2_30_Ismael]] | [[PRG2_30_MarcosH]] | [[PRG2_30_Xukai]] | [[PRG2_30_Alejandro]] | [[PRG2_30_David]] |
 31.	En un determinado comercio se realiza un descuento dependiendo del precio de cada producto. Si el precio es inferior a 6 euros, no se hace descuento; si es mayor o igual a 6 euros y menos que 60 euros, se hace un 5 por 100 de descuento, y si es mayor o igual a 60 euros, se hace un 10 por 100 de descuento. Hacer el algoritmo que lee el precio de un producto y nos calcula y escribe su precio final. [[PRG2_31_Xukai]]
-32.	Algoritmo que lee tres números distintos y nos dice cuál de ellos es el menor. [[PRG2_32_Diego]] | [[PRG2_32_Andrei]]
+32.	Algoritmo que lee tres números distintos y nos dice cuál de ellos es el menor. [[PRG2_32_Diego]] | [[PRG2_32_Andrei]] | [[PRG2_32_Álvaro]]
 33.	Algoritmo que lee tres números cualesquiera y los escribe ordenados de forma descendente. [[PRG2_33_Diego]] | [[PRG2_33_MarcosH]]
 34.	Algoritmo que lee cuatro números A, B, C y D cualesquiera y nos indica todas sus relaciones de igualdad (son los cuatro iguales, son iguales A y C, son iguales B, C y D, son iguales A y C al tiempo que B y D, etc.)
 35.	Algoritmo que lee como datos de entrada una fecha expresada en día (del 1 al 31), mes (del 1 al 12) y años (en número) y nos dice la fecha que será el día siguiente. Se supondrá que febrero tiene siempre 28 días.
