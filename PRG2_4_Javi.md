@@ -1,5 +1,4 @@
-´´´java
-
+´´´Java
 import java.util.Scanner;
 
 public class PRG2_04_Javi {
