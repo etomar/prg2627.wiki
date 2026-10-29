@@ -43,7 +43,7 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 _________________________________________________________________________
 38.	Algoritmo que lee una secuencia de números no nulos, termina con la introducción de un 0, y obtiene e imprime el mayor, visualizando un mensaje de si se ha leído algún número negativo. [[PRG2_38_Xukai]] | [[PRG2_38_Miguel]]
 39.	Algoritmo que lee un número entero positivo N y calcula e imprime su factorial N!.
-40.	Algoritmo que lee tres números A, B y C, los imprime en orden creciente e indica si fueron introducidos en ese orden.
+40.	Algoritmo que lee tres números A, B y C, los imprime en orden creciente e indica si fueron introducidos en ese orden. [[PRG2_40_Miguel]]
 41.	Algoritmo que genera la lista de los N primeros números primos, siendo N el dato de entrada. [[PRG2_41_Xukai]]
 42.	Algoritmo que calcula e imprime los números perfectos menores que 1000. (Un número es perfecto si la suma de sus divisores, excepto él mismo, es igual al propio número.)
 43.	Algoritmo que calcula el máximo común divisor de dos números enteros positivos por el algoritmo de Euclides.
