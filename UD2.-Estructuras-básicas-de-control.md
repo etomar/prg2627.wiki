@@ -51,7 +51,7 @@ _________________________________________________________________________
 45.	Algoritmo que lee un número entero positivo N e imprime su tabla de multiplicar. | [[PRG2_45_Álvaro]] | [[PRG2_45_Diego]] | [[PRG2_45_Ismael]] | [[PRG_45_Miguel]]| [[PRG2_45_Diego(2)]] | [[PRG2_45_Xukai]] | [[PRG2_45_David]] |
 46.	Algoritmo que lee un número entero y positivo N y escribe la lista de sus divisores.
 47.	Algoritmo que lee un número entero y positivo N y calcula y escribe la suma de sus divisores.
-48.	Programa que lee una frase en una línea y cuenta su número de vocales. [[PRG2_48_Xukai]]
+48.	Programa que lee una frase en una línea y cuenta su número de vocales. [[PRG2_48_Xukai]] | [[PRG2_48_MarcosH]] |
 49.	Programa que obtiene e imprime la lista de interés producido y capital acumulado anualmente, por un capital inicial C, impuesto con un rédito R durante N años a interés compuesto. El interés anual obtenido se calcula mediante la fórmula:
  
 El capital se incrementa cada año con los intereses producidos en el mismo.
