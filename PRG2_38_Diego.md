@@ -4,9 +4,8 @@ public class Ejercicio38 {
     public static void main(String[] args) {
         Scanner dato = new Scanner (System.in);
         
-        int num, max, contador;
+        int num, max;
         max = 0;
-        contador = 0;
         boolean negativo = false;
 
         System.out.println("Dame numeros (0 = terminar): ");
