@@ -1,4 +1,4 @@
-´´´ Java
+```Java
 import java.util.Scanner;
 
 class Ejercicio23 {
@@ -26,4 +26,4 @@ class Ejercicio23 {
         sc.close();
     }
 }
-´´´
+```
