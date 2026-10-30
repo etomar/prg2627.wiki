@@ -86,7 +86,7 @@ Ejemplo: Si se lee 61 de 1992, se obtiene 01 03 1992.
 59.	Programa que calcula el valor de ex según la fórmula:
   Siendo los datos de entrada X(real) y N(entero positivo).
 
-60.	Realiza un programa utilizando bucles que muestre la siguiente figura por pantalla: | [[PRG2_60_David]] |
+60.	Realiza un programa utilizando bucles que muestre la siguiente figura por pantalla: | [[PRG2_60_David]] | [[PRG2_60_Alejandro]]
 *
 **
 ***
