@@ -46,7 +46,7 @@ _________________________________________________________________________
 40.	Algoritmo que lee tres números A, B y C, los imprime en orden creciente e indica si fueron introducidos en ese orden. [[PRG2_40_Miguel]]
 41.	Algoritmo que genera la lista de los N primeros números primos, siendo N el dato de entrada. [[PRG2_41_Xukai]]
 42.	Algoritmo que calcula e imprime los números perfectos menores que 1000. (Un número es perfecto si la suma de sus divisores, excepto él mismo, es igual al propio número.) [[PRG2_42_Xukai]]
-43.	Algoritmo que calcula el máximo común divisor de dos números enteros positivos por el algoritmo de Euclides.
+43.	Algoritmo que calcula el máximo común divisor de dos números enteros positivos por el algoritmo de Euclides. [[PRG2_43_Xukai]]
 44.	Algoritmo que determina si dos números enteros positivos son amigos. (Dos números son amigos si la suma de los divisores del primero, excepto él mismo, es igual al segundo, y viceversa.)
 45.	Algoritmo que lee un número entero positivo N e imprime su tabla de multiplicar. | [[PRG2_45_Álvaro]] | [[PRG2_45_Diego]] | [[PRG2_45_Ismael]] | [[PRG_45_Miguel]]| [[PRG2_45_Diego(2)]] | [[PRG2_45_Xukai]] | [[PRG2_45_David]] |
 46.	Algoritmo que lee un número entero y positivo N y escribe la lista de sus divisores. [[PRG2_46_Diego]]
