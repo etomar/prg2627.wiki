@@ -4,7 +4,8 @@ import java.util.Scanner;
 public class Fibonacci {
     public static void main(String[] args) {
         int n;
-        int ant2 = 0, ant1= 1;
+        int ant2 = 0, ant1= 1 
+        int = actual = ant1 + ant2;
 
         Scanner sc = new Scanner(System.in);
 
@@ -20,7 +21,7 @@ public class Fibonacci {
         System.out.println(ant1);
         
         for (int i = 3; i <= n; i++) {
-            int actual = ant1 + ant2;
+            actual = ant1 + ant2;
             System.out.println(actual);
             ant2 = ant1;
             ant1 = actual;
