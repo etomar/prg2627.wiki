@@ -7,7 +7,7 @@ public class Ejercicio22 {
 
         System.out.println("Introduce un numero positivo");
         int valor = lector.nextInt();
-        System.out.println("Introduce la sucesión fibonacci que deseas ver");
+        System.out.println("Introduce la cantidad de sucesión fibonacci que deseas ver");
         int sucesion = lector.nextInt();
         int base = 0, numAnt = 0;
 
