@@ -39,7 +39,7 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 34.	Algoritmo que lee cuatro números A, B, C y D cualesquiera y nos indica todas sus relaciones de igualdad (son los cuatro iguales, son iguales A y C, son iguales B, C y D, son iguales A y C al tiempo que B y D, etc.)
 35.	Algoritmo que lee como datos de entrada una fecha expresada en día (del 1 al 31), mes (del 1 al 12) y años (en número) y nos dice la fecha que será el día siguiente. Se supondrá que febrero tiene siempre 28 días.
 36.	Algoritmo que lee dos números enteros, positivos y distintos y nos dice si el mayor es múltiplo del menor o, lo que es lo mismo, si el menor es divisor del mayor. [[PGR2_36_Miguel]] | [[PRG2_36_Álvaro]] | [[PRG2_36_Diego]]
-37.	Algoritmo que calcula la edad de una persona recibiendo como datos de entrada la fecha de nacimientos y la fecha actual, ambas en tres variables que recibirán el día (del 1 al 31), el mes (del 1 al 12) y el año en número entero.
+37.	Algoritmo que calcula la edad de una persona recibiendo como datos de entrada la fecha de nacimientos y la fecha actual, ambas en tres variables que recibirán el día (del 1 al 31), el mes (del 1 al 12) y el año en número entero. [[PRG2_37_Diego]]
 _________________________________________________________________________
 38.	Algoritmo que lee una secuencia de números no nulos, termina con la introducción de un 0, y obtiene e imprime el mayor, visualizando un mensaje de si se ha leído algún número negativo. [[PRG2_38_Xukai]] | [[PRG2_38_Miguel]] | [[PRG2_38_Diego]]
 39.	Algoritmo que lee un número entero positivo N y calcula e imprime su factorial N!. [[PRG2_39_Xukai]]
