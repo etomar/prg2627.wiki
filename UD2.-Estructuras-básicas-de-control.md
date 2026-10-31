@@ -78,7 +78,7 @@ Ejemplo: Si se lee 01 03 1992, se obtiene 61 de 1992.
 55.	Programa que lee el número de orden de un día y su año e indica de qué fecha se trata.
 Ejemplo: Si se lee 61 de 1992, se obtiene 01 03 1992.
 
-56.	Programa que lee un número N entero positivo y obtiene su descomposición factorial (sus factores primos).
+56.	Programa que lee un número N entero positivo y obtiene su descomposición factorial (sus factores primos). [[PRG2_56_Diego]]
 57.	Programa que lee dos números N1 y N2 enteros positivos y obtiene su mínimo común múltiplo. (Se sabe que el mínimo común múltiplo de dos números es igual a su producto N1 · N2 dividido entre su MCD).
 
 58.	Programa que lee una secuencia de calificaciones numéricas (entre 0 y 10) que termina con el valor -1 y calcula e imprime la media aritmética, el número y porcentaje de aprobados y el número y porcentaje de suspensos.
