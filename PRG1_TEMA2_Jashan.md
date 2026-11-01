@@ -1,3 +1,4 @@
+```
 	    import java.util.Scanner;
 
 public class Main{
@@ -6,25 +7,37 @@ public class Main{
 	    scanner teclado = new scanner (System.in)
         int num1 num2 num3
         
-        
-        System.out.printl("Dame el primer");
+    
+        System.out.print("Dame el primer");
         n1=sc.nextInt();
 
 	    
-		System.out.printl("dame el segundo");
+		System.out.print("dame el segundo");
 		n2=sc.nextInt();
 		
-		System.out.printl("dame el tercer");
+		System.out.print("dame el tercer");
 		n2=sc.nextInt();  
 		
 		
 		max=n1
 		
+		if (n2 > max) {
+		    max = n2;
+		}
 		
-		sc.close
+		if (n3 > max) {
+		    max = n3;
+		}
+		
+		System.out.printl("El valor mas grande es:" + max ");
+		
+		sc.close();
 		
 		
 	}
 }
 
+
+
+```java
 
