@@ -21,8 +21,8 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 16.	Acepta 10 números enteros y muestra su suma. [[PRG2_16_Héctor]] | [[PRG2_16_Itzel]] | [[PRG2_16_David]] | [[PRG2_16_Álvaro]] | [[PRG2_16_Diego]]
 17.	Muestra por pantalla la suma de los 50 primeros naturales, empezando desde el 0.[[PRG2_17_Héctor]]| [[PRG2_17_Itzel]] | [[PRG2_17_David]] | [[PRG2_17_Alejandro]]
 18.	Multiplica 2 números enteros aceptados por teclado, mediante sumas sucesivas. [[PRG2_18_Héctor]] | [[PRG2_18_Itzel]] | [[PRG2_18_David]] |
-19.	Multiplica 2 números enteros aceptados por teclado, mediante sumas sucesivas, optimizando proceso.[[PRG2_19_Itzel]]|
-20.	Calcula la potencia de 2 números aceptados por teclado mediante productos.[[PRG2_20_Itzel]]|
+19.	Multiplica 2 números enteros aceptados por teclado, mediante sumas sucesivas, optimizando proceso. | [[PRG2_19_Itzel]]
+20.	Calcula la potencia de 2 números aceptados por teclado mediante productos. | [[PRG2_20_Itzel]] | [[PRG2_20_David]] |
 21.	Calcula el cociente de 2 números enteros aceptados por teclado mediante restas sucesivas.[[PRG2_21_Itzel]]| [[PRG2_21_Xukai]]
 22.	Algoritmo que lee un número entero y positivo N y escribe los N primeros términos de la sucesión de Fibonacci. La sucesión se caracteriza porque cada término es igual a la suma de sus dos anteriores, a0=1; a1=1; an=an-1 + an-2.[[PRG2_22_Itzel]]| [[PRG2_22_Miguel]] | [[PRG2_22_David]] | [[PRG2_22_Xukai]] | [[PRG2_22_Héctor]]
 23.	Acepta 100 números y muestra cuantos de dichos números son iguales, menores o mayores que 0.[[PRG2_23_Itzel]]| [[PRG2_23_Héctor]] | [[PRG2_23_Valeska]]
