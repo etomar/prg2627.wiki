@@ -21,6 +21,7 @@ public class PRG2_18_David
         System.out.println("Introduce otro número: ");
         b = tec.nextInt();
 
+
         // Sólo sirve para números enteros positivos.
 
         for(int i = 1; i <= b; i++)
