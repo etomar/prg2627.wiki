@@ -7,8 +7,10 @@ public class PRG2_18_David
     public static void main(String[] args)
     {
         // Variables
+
         int a, b, resultado = 0;
         
+
         // Programa
 
         Scanner tec = new Scanner(System.in);
