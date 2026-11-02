@@ -4,21 +4,21 @@ public class Ejercicio50 {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
-        double p, e = 0, value;
+        double p, e = 0, sum;
         int i = 0;
 
         System.out.print("Introduce la precisión (P): ");
         p = sc.nextDouble();
 
-        value = 1.0 / factorial(i);
+        sum = 1.0 / factorial(i);
 
-        for (; value >= p ; i++) {
+        for (; sum >= p ; i++) {
 
-            e += value;
-            value = 1.0 / factorial(i);
+            e += sum;
+            sum = 1.0 / factorial(i);
         }
 
-        e += value;
+        e += sum;
 
         System.out.println("El valor aproximado de e es: " + e);
 
