@@ -13,7 +13,7 @@ public class NotasEvaluaciones {
         double notaRecuperacion, notaSuficiencia;
         double notaFinal;
 
-        // Pedir las notas de las tres evaluaciones
+        
         System.out.print("Introduce la nota de la primera evaluacion: ");
         nota1 = teclado.nextDouble();
 
@@ -23,7 +23,7 @@ public class NotasEvaluaciones {
         System.out.print("Introduce la nota de la tercera evaluacion: ");
         nota3 = teclado.nextDouble();
 
-        // Comprobar si todas estan aprobadas
+        
         if (nota1 >= 5 && nota2 >= 5 && nota3 >= 5) {
 
             notaFinal = (nota1 + nota2 + nota3) / 3;
@@ -32,7 +32,7 @@ public class NotasEvaluaciones {
 
         } else {
 
-            // Contar el numero de evaluaciones suspendidas
+           
             int suspendidas = 0;
 
             if (nota1 < 5) {
@@ -47,7 +47,7 @@ public class NotasEvaluaciones {
                 suspendidas++;
             }
 
-            // Si solamente tiene una suspendida
+         
             if (suspendidas == 1) {
 
                 System.out.print("Introduce la nota de recuperacion: ");
@@ -65,7 +65,7 @@ public class NotasEvaluaciones {
 
             } else {
 
-                // Si tiene mas de una suspendida
+              
                 System.out.print("Introduce la nota de suficiencia: ");
                 notaSuficiencia = teclado.nextDouble();
 
@@ -73,7 +73,7 @@ public class NotasEvaluaciones {
             }
         }
 
-        // Mostrar la nota final
+     
         System.out.println("La nota final es: " + notaFinal);
 
         teclado.close();
