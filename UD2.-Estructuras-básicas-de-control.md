@@ -65,7 +65,7 @@ Primer factor	Segundo factor	Acumulador
 25		6		0
 50		3		50
 100		1		150
-200		0		150
+200		0		150 | [[PRG2_51_Diego]]
 
 52.	Programa que lee 100 datos, compuesto cada uno de ellos por la inicial del nombre de la persona y su sueldo neto mensual, y obtiene e imprime el nombre y sueldo de la persona que más cobra y de la que menos. Si hay varias se imprime la primera que aparezca en la secuencia de entrada.
 
