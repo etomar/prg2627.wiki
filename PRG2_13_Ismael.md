@@ -15,7 +15,6 @@ public class PRG2_13_Ismael {
         double gastosFijos, gastosConsumo;
         double iva, total;
 
-        // Pedir datos
         System.out.print("Introduce la lectura anterior: ");
         lecturaAnterior = teclado.nextInt();
 
@@ -25,13 +24,10 @@ public class PRG2_13_Ismael {
         System.out.print("Introduce el numero de llamadas: ");
         llamadas = teclado.nextInt();
 
-        // Calcular pasos consumidos
         pasos = lecturaActual - lecturaAnterior;
 
-        // Calcular gastos fijos
         gastosFijos = llamadas * 4 * 0.01;
 
-        // Calcular gastos de consumo por tramos
         if (pasos <= 100) {
             gastosConsumo = pasos * 0.07;
         } 
@@ -45,13 +41,12 @@ public class PRG2_13_Ismael {
                     + ((pasos - 250) * 0.04);
         }
 
-        // Calcular IVA (21%)
         iva = (gastosFijos + gastosConsumo) * 0.21;
 
-        // Calcular total
+        
         total = gastosFijos + gastosConsumo + iva;
 
-        // Mostrar resultados
+        
         System.out.println("\n----- FACTURA TELEFONICA -----");
 
         System.out.printf("Gastos fijos: %.2f euros%n", gastosFijos);
