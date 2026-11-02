@@ -57,8 +57,7 @@ _________________________________________________________________________
 El capital se incrementa cada año con los intereses producidos en el mismo.
 
 50.	Programa que calcula e imprime el valor del número e como suma de la serie:
-1 / i! = 1/0! + 1/1! + 1 / 2! + … +1/N! [[PRG2_50_Diego]]
-El resultado se obtendrá con una precisión superior a un valor P, que será el dato de entrada. El programa ha de obtener y acumular sumando de la serie hasta el primero que sea inferior a P. [[PRG2_50_Xukai]]
+1 / i! = 1/0! + 1/1! + 1 / 2! + … +1/N! El resultado se obtendrá con una precisión superior a un valor P, que será el dato de entrada. El programa ha de obtener y acumular sumando de la serie hasta el primero que sea inferior a P. [[PRG2_50_Xukai]] | [[PRG2_50_Diego]]
 
 51.	Programa que calcula el producto de dos números enteros positivos mediante el denominado “algoritmo ruso del producto”.
 Este algoritmo consiste en duplicar el primer factor y dividir (cociente entero) por 2 el segundo hasta que el segundo factor se hace 0. Cuando el segundo factor es impar se acumula el primer factor donde se va a obtener el resultado. Ejemplo:
