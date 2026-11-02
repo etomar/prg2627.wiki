@@ -3,7 +3,7 @@
 
 import java.util.Scanner;
 
-public class FacturaTelefono {
+public class PRG2_13_Ismael {
 
     public static void main(String[] args) {
 
