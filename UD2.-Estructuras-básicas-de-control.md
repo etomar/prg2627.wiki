@@ -19,7 +19,7 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 14.	Acepta 5 caracteres que forman una palabra y comprueba si es palíndroma. (Ej.: SACAS) | [[PRG2_14_MarcosH]] | [[PRG2_14_Héctor]]| [[PRG2_14_Itzel]] | [[PRG2_14_Ismael]]
 15.	Acepta las notas de tres evaluaciones y calcula la media si están todas aprobadas. Si tiene una suspendida, se pide la nota de recuperación y si esta es 5, 6 o 7 su nota final es un 5, y si es 8, 9 o 10 la nota final es un 6, en otro caso será un 4. Si ha suspendido más de una evaluación se le pide la nota de suficiencia que es la nota final.[[PRG2_15_Héctor]]| [[PRG2_15_Itzel]] | [[PRG2_15_Ismael]]
 16.	Acepta 10 números enteros y muestra su suma. [[PRG2_16_Héctor]] | [[PRG2_16_Itzel]] | [[PRG2_16_David]] | [[PRG2_16_Álvaro]] | [[PRG2_16_Diego]] | [[PRG2_16_Ismael]]
-17.	Muestra por pantalla la suma de los 50 primeros naturales, empezando desde el 0.[[PRG2_17_Héctor]]| [[PRG2_17_Itzel]] | [[PRG2_17_David]] | [[PRG2_17_Alejandro]]
+17.	Muestra por pantalla la suma de los 50 primeros naturales, empezando desde el 0.[[PRG2_17_Héctor]]| [[PRG2_17_Itzel]] | [[PRG2_17_David]] | [[PRG2_17_Alejandro]] | [[PRG2_17_Ismael]]
 18.	Multiplica 2 números enteros aceptados por teclado, mediante sumas sucesivas. [[PRG2_18_Héctor]] | [[PRG2_18_Itzel]] | [[PRG2_18_David]] |
 19.	Multiplica 2 números enteros aceptados por teclado, mediante sumas sucesivas, optimizando proceso. | [[PRG2_19_Itzel]]
 20.	Calcula la potencia de 2 números aceptados por teclado mediante productos. | [[PRG2_20_Itzel]] | [[PRG2_20_David]] |
