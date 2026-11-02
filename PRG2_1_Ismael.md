@@ -2,7 +2,7 @@
 
 import java.util.Scanner;
 
-public class MayorOIgual {
+public class PRG2_1_Ismael {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
