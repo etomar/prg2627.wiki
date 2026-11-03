@@ -29,7 +29,7 @@ Realiza el ordinograma o el pseudocódigo y la codificación en Java de los sigu
 24.	Acepta un número entero (validando que no sea negativo) y muestra cuantos dígitos tiene.[[PRG2_24_Diego]] | [[PRG2_24_MarcosH]] | [[PRG2_24_Alejandro]] | [[PRG2_24_Javi]] | [[PRG2_24_Xukai]] | [[PRG2_24_David]] |[[PRG2_24_Itzel]]| [[PRG2_24_Valeska]]
 25.	Acepta 10 enteros y muestra el par mayor y el impar menor. [[PRG2_25_Xukai]] | [[PRG2_25_Miguel]] | [[PRG2_25_Álvaro]] | [[PRG2_25_MarcosH]] | [[PRG2_25_Michelle]] | [[PRG2_25_Diego]] | [[PRG2_25_Andrei]]| [[PRG2_25_Itzel]] | [[PRG2_25_Ismael]] | [[PRG2_25_Javi]] | [[PRG2_25_Alejandro]] | [[PRG2_25_David]] |
 26.	Acepta texto(que termina con un punto) y muestra los siguientes datos: número de caracteres, número de palabras y de frases(separadas por punto y coma), número de palabras por frase.[[PRG2_26_Itzel]]|
-27.	Realiza el juego del Master Mind(indica los muertos y heridos de cada tirada) con 2 caracteres y 2 intentos.[[PRG2_27_Itzel]]| [[PRG2_27_Diego]]
+27.	Realiza el juego del Master Mind(indica los muertos y heridos de cada tirada) con 2 caracteres y 2 intentos.[[PRG2_27_Itzel]] | [[PRG2_27_Diego]] | [[PRG2_27_David]] |
 28.	Acepta una serie de notas (finalizando con una negativa) y calcula la media. [[PRG2_28_MarcosH]] || [[PRG2_28_Bilal]] | [[PRG2_28_Xukai]] | [[PRG2_28_David]] | [[PRG2_28_Diego]]
 29.	Acepta la temperatura de 10 días, 5 por día, indicando cuantos días la temperatura media fue < 0. [[PRG2_29_Héctor]] | [[PRG2_29_Xukai]] | [[PRG2_29_MarcosH]] | [[PRG2_29_Diego]] | [[PRG2_29_David]] |[[PRG2_29_Itzel]]| 
 30.	Acepta un número entero y comprueba si es primo o no. [[PRG2_30_Ismael]] | [[PRG2_30_MarcosH]] | [[PRG2_30_Xukai]] | [[PRG2_30_Alejandro]] | [[PRG2_30_David]] |[[PRG2_30_Itzel]]| 
