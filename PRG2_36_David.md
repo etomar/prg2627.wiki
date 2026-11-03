@@ -18,7 +18,7 @@ public class PRG2_36_David
         for(int i = 1; i <= 2; i++)
         {
 
-            System.out.println("Introduce un número. El primer valor es para el valor alto, y el segundo para el valor bajo: ");
+            System.out.println("Introduce un número: ");
             n = tec.nextInt();
 
             if (i == 1)
@@ -26,30 +26,52 @@ public class PRG2_36_David
 
             if (i == 2)
                 num2 = n;
+        }
 
-            if (num2 == 0)
-            {
-                System.out.println("No se puede dividir entre 0.");
-            }
+        if (num1 > num2 && num2 == 0)
+        {
+            System.out.println("No se puede dividir entre 0.");
+        }
 
-            else if (num1 == num2)
-            {
-                System.out.println("El primer valor no puede ser igual que el segundo.");
-            }
+        else if (num2 > num1 && num1 == 0)
+        {
+            System.out.println("No se puede dividir entre 0.");
+        }
 
-            else
+        else if (num1 == num2)
+        {
+            System.out.println("El primer valor no puede ser igual que el segundo.");
+        }
+
+        else
+        {
+            
+            if (num1 > num2)
             {
                 if(num1 % num2 == 0)
                 {
-                    System.out.println("El segundo valor es divisor del primero o lo que es lo mismo, el primero es múltiplo del segundo.");
+                    System.out.println(num2 + " es divisor de " + num1 + ", es decir, " + num1 + " es múltiplo de " + num2);
                 }
 
                 else
                 {
-                    System.out.println("El segundo valor no es divisor del primero o lo que es lo mismo, el primero no es múltiplo del segundo.");
+                    System.out.println(num2 + " no es divisor de " + num1 + ", es decir, " + num1 + " no es múltiplo de " + num2);
                 }
             }
 
+            else
+            {
+                if(num2 % num1 == 0)
+                {
+                    System.out.println(num1 + " es divisor de " + num2 + ", es decir, " + num2 + " es múltiplo de " + num1);
+                }
+
+                else
+                {
+                    System.out.println(num1 + " no es divisor de " + num2 + ", es decir, " + num2 + " no es múltiplo de " + num1);
+                }
+            }
+        
         }
 
         tec.close();
