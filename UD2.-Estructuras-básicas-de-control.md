@@ -116,7 +116,7 @@ Ejemplo: Si se lee 61 de 1992, se obtiene 01 03 1992.
  
 
 AMPLIACIÓN DE JERCICIOS.
-1)	Realiza un programa que calcule las soluciones reales de una ecuación de segundo grado, de la forma: ax2+bx+c=0
+1)	Realiza un programa que calcule las soluciones reales de una ecuación de segundo grado, de la forma: ax2+bx+c=0 [[PRG2_1(Extra)_Diego]]
 
 2)	Realiza un programa que calcule el coste de una llamada telefónica de acuerdo a las siguientes premisas:
 a) Toda llamada que dure menos de tres minutos cuesta 30 céntimos.
