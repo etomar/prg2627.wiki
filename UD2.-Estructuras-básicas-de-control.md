@@ -121,6 +121,7 @@ AMPLIACIÓN DE JERCICIOS.
 2)	Realiza un programa que calcule el coste de una llamada telefónica de acuerdo a las siguientes premisas:
 a) Toda llamada que dure menos de tres minutos cuesta 30 céntimos.
 b) Cada minuto adicional a partir de los tres cuesta 9 céntimos.
+[[PRG2_2(Extra)_Diego]]
 
 3)	Realizar un programa que pide las calificaciones de un alumno (I, s, B, N, S) y visualiza la media de estas.
 
