@@ -125,7 +125,7 @@ b) Cada minuto adicional a partir de los tres cuesta 9 céntimos.
 
 3)	Realizar un programa que pide las calificaciones de un alumno (I, s, B, N, S) y visualiza la media de estas.
 
-4)	Realiza un programa que calcule la suma de la serie 3+7+11+... hasta llegar al 1500 mediante los tres tipos de bucles estudiados.
+4)	Realiza un programa que calcule la suma de la serie 3+7+11+... hasta llegar al 1500 mediante los tres tipos de bucles estudiados.[[PRG2_4(Extra)_Diego]]
 
 5)	Introducir dos números por teclado y mediante un menú calcular su suma, resta, multiplicación o división.
 
