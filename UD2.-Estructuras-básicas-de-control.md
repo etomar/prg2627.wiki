@@ -67,7 +67,7 @@ Primer factor	Segundo factor	Acumulador
 100		1		150
 200		0		150 | [[PRG2_51_Diego]] | [[PRG2_51_David]] |
 
-52.	Programa que lee 100 datos, compuesto cada uno de ellos por la inicial del nombre de la persona y su sueldo neto mensual, y obtiene e imprime el nombre y sueldo de la persona que más cobra y de la que menos. Si hay varias se imprime la primera que aparezca en la secuencia de entrada.
+52.	Programa que lee 100 datos, compuesto cada uno de ellos por la inicial del nombre de la persona y su sueldo neto mensual, y obtiene e imprime el nombre y sueldo de la persona que más cobra y de la que menos. Si hay varias se imprime la primera que aparezca en la secuencia de entrada. [[PRG2_52_Diego]]
 
 53.	Programa que recibe como datos de entrada dos números enteros positivos N y M, y calcula e imprime los múltiplos de N, inferiores a M, sean capicúas.
 
