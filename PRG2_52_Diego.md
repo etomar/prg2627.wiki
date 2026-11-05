@@ -4,7 +4,7 @@ public class Ejercicio52 {
     public static void main(String[] args) {
         Scanner dato = new Scanner(System.in);
 
-        final int max_datos = 3;
+        final int max_datos = 100;
         char inicial_nombre, inicial_max, inicial_min;
         double sueldo, sueldo_max, sueldo_min;
         sueldo_max = 0;
