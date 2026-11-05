@@ -2,6 +2,7 @@
 import java.util.Scanner;
 
 public class PRG2_10_Javi {
+
     public static void main(String[] args) {
 
         double num1, num2, num3, num4, max;
