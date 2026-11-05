@@ -8,7 +8,7 @@ public class PRG2_38_David
     {
         // Variables
 
-        int numero, negativos = 0;
+        int numero, max = -2147483648, negativos = 0;
         boolean hayNegativo = false;
 
 
@@ -27,6 +27,11 @@ public class PRG2_38_David
                 negativos++;
             }
 
+            if(numero > max)
+            {
+                max = numero;
+            }
+
             System.out.print("Introduce números no nulos: ");
             numero = tec.nextInt();
         }
@@ -35,6 +40,7 @@ public class PRG2_38_David
         {
             System.out.println("Se han introducido números negativos");
             System.out.println("Número de negativos introducidos: " + negativos);
+            System.out.println("Máximo valor introducido: " + max);
         }
         else
         {
