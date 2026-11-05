@@ -2,6 +2,7 @@
 import java.util.Scanner;
 
 public class PRG2_8_Javi {
+
     public static void main(String[] args) {
 
         int num;
