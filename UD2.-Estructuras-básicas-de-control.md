@@ -100,7 +100,7 @@ Ejemplo: Si se lee 61 de 1992, se obtiene 01 03 1992.
   *****
     ***
       *
-.|[[PRG2_61_Itzel]]| [[PRG2_61_Diego]]
+.|[[PRG2_61_Itzel]]| [[PRG2_61_Diego]] | [[PRG2_61_Jashan]]
 
 62.	Realiza un programa utilizando bucles que muestre la siguiente figura por pantalla:
       *
