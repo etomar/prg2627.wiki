@@ -127,7 +127,7 @@ b) Cada minuto adicional a partir de los tres cuesta 9 céntimos.
 
 4)	Realiza un programa que calcule la suma de la serie 3+7+11+... hasta llegar al 1500 mediante los tres tipos de bucles estudiados.[[PRG2_4(Extra)_Diego]]
 
-5)	Introducir dos números por teclado y mediante un menú calcular su suma, resta, multiplicación o división.
+5)	Introducir dos números por teclado y mediante un menú calcular su suma, resta, multiplicación o división. [[PRG2_5(Extra)_Diego]]
 
 6)	Desarrollar un programa que determine en un conjunto de 100 números introducidos por teclado cuántos son menores de 15, cuántos mayores de 55 y cuántos están comprendidos entre 45 y 55.
 
