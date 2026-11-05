@@ -123,7 +123,7 @@ a) Toda llamada que dure menos de tres minutos cuesta 30 céntimos.
 b) Cada minuto adicional a partir de los tres cuesta 9 céntimos.
 [[PRG2_2(Extra)_Diego]]
 
-3)	Realizar un programa que pide las calificaciones de un alumno (I, s, B, N, S) y visualiza la media de estas.
+3)	Realizar un programa que pide las calificaciones de un alumno (I, s, B, N, S) y visualiza la media de estas. [[PRG2_3(Extra)_Diego]]
 
 4)	Realiza un programa que calcule la suma de la serie 3+7+11+... hasta llegar al 1500 mediante los tres tipos de bucles estudiados.[[PRG2_4(Extra)_Diego]]
 
