@@ -141,6 +141,7 @@ b) Cada minuto adicional a partir de los tres cuesta 9 céntimos.
 a) Hora mañana: 5 euros.
 b) Hora tarde: 6 euros.
 c) En caso de ser festivo el valor de la hora se incrementa un 25% más.
+ [[PRG2_Extra_10_Gabriel]]
 
 11)	Introducir a través del teclado la fecha actual con el siguiente formato: DD:MM:AA. Calcular la fecha dentro de n días.
 
