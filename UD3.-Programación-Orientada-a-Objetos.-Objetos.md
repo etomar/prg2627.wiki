@@ -8,8 +8,8 @@ La clase tiene que tener:
 - Un constructor _Finanzas ()_ por defecto, el cual establecerá el cambio Dólar-Euro en 1.36.
 - Un constructor _Finanzas (double)_, el cual permitirá configurar el cambio dólar-euro.
 
-1. Realiza una clase _MiNumero_ que proporcione el doble, triple y cuádruple de un número proporcionado en su constructor (realiza un método para doble, otro para triple y otro para cuádruple). Haz que la clase tenga un método _main_ y comprueba los distintos métodos.
-2. Realiza una clase _Número_ que almacene un número entero y tenga las siguientes características:
+3. Realiza una clase _MiNumero_ que proporcione el doble, triple y cuádruple de un número proporcionado en su constructor (realiza un método para doble, otro para triple y otro para cuádruple). Haz que la clase tenga un método _main_ y comprueba los distintos métodos.
+4. Realiza una clase _Número_ que almacene un número entero y tenga las siguientes características:
     - Constructor por defecto que inicializa a 0 el número interno.
     - Constructor que inicializa el número interno.
     - Método aniade que permite sumarle un número al valor interno.
@@ -18,11 +18,11 @@ La clase tiene que tener:
     - Método getDoble. Devuelve el doble del valor interno.
     - Método getTriple. Devuelve el triple del valor interno.
     - Método setNumero. Inicializa de nuevo el valor interno.
-3. Modifica clase satélite de la cuestión 4, añadiendo los siguientes métodos y creando una clase de prueba:
+5. Modifica clase satélite de la cuestión 4, añadiendo los siguientes métodos y creando una clase de prueba:
     - Método _void variaAltura(double desplazamiento)_: Este método acepta un parámetro que será positivo o negativo dependiendo de si el satélite tiene que alejarse o acercarse a La Tierra.
     - Método _boolean enOrbita()_: Este método devolverá _false_ si el satélite está en tierra, y _true_ en caso contrario.
     - Método _void variaPosicion(double variap, double variam)_: Este método permite modificar los atributos de posición (meridiano y paralelo) mediante los parámetros variap y variam. Estos parámetros serán valores positivos o negativos relativos que harán al satélite modificar su posición.
-4. Crea la clase _Peso_, la cual tendrá las siguientes características:
+6. Crea la clase _Peso_, la cual tendrá las siguientes características:
     - Deberá tener un atributo donde se almacene el peso de un objeto en kilogramos.
     - En el constructor se le pasará el peso y la medida en la que se ha tomado (‘Lb’ para libras, ‘Li’ para lingotes, ‘Oz’ para onzas, ‘P’ para peniques, ‘K’ para kilos, ‘G’ para gramos y ‘Q’ para quintales).
     - Deberá de tener los siguientes métodos:
@@ -44,9 +44,9 @@ Para la realización del ejercicio toma como referencia los siguientes datos:
 
 Crea además un método _main_ para testear y verificar los métodos de esta clase.
 
-1. Crea una clase con un método _millasAMetros()_ que toma como parámetro de entrada un valor en millas marinas y las convierte a metros. Una vez tengas este método escribe otro _millasAKilometros()_ que realice la misma conversión, pero esta vez exprese el resultado en kilómetros. Nota: 1 milla marina equivale a 1852 metros.
-2. Crea la clase _Coche_ con dos constructores. Uno no toma parámetros y el otro sí. Los dos constructores inicializarán los atributos marca y modelo de la clase. Crea dos objetos (cada objeto llama a un constructor distinto) y verifica que todo funciona correctamente.
-3. Implementa una clase _Consumo_, la cual forma parte de la centralita electrónica de un coche y tiene las siguientes características:
+7. Crea una clase con un método _millasAMetros()_ que toma como parámetro de entrada un valor en millas marinas y las convierte a metros. Una vez tengas este método escribe otro _millasAKilometros()_ que realice la misma conversión, pero esta vez exprese el resultado en kilómetros. Nota: 1 milla marina equivale a 1852 metros.
+8. Crea la clase _Coche_ con dos constructores. Uno no toma parámetros y el otro sí. Los dos constructores inicializarán los atributos marca y modelo de la clase. Crea dos objetos (cada objeto llama a un constructor distinto) y verifica que todo funciona correctamente.
+9. Implementa una clase _Consumo_, la cual forma parte de la centralita electrónica de un coche y tiene las siguientes características:
     - Atributos:
 
 – kms. Kilómetros recorridos por el coche.
@@ -67,13 +67,13 @@ Crea además un método _main_ para testear y verificar los métodos de esta cla
 
 No olvides crear un constructor para la clase que establezca el valor de los atributos. Elige el tipo de datos más apropiado para cada atributo.
 
-1. Para la clase anterior implementa los siguientes métodos, los cuales podrán modificar los valores de los atributos de la clase:
+10. Para la clase anterior implementa los siguientes métodos, los cuales podrán modificar los valores de los atributos de la clase:
     - setKms
     - setLitros
     - setVmed
     - setPgas
-2. El restaurante mejicano de Israel cuya especialidad son las papas con chocos nos pide diseñar un método con el que se pueda saber cuántos clientes pueden atender con la materia prima que tienen en el almacén. El método recibe la cantidad de papas y chocos en kilos y devuelve el número de clientes que puede atender el restaurante teniendo en cuenta que, por cada tres personas, Israel utiliza un kilo de papas y medio de chocos.
-3. Modifica el programa anterior creando una clase que permita almacenar los kilos de papas y chocos del restaurante. Implementa los siguientes métodos:
+11. El restaurante mejicano de Israel cuya especialidad son las papas con chocos nos pide diseñar un método con el que se pueda saber cuántos clientes pueden atender con la materia prima que tienen en el almacén. El método recibe la cantidad de papas y chocos en kilos y devuelve el número de clientes que puede atender el restaurante teniendo en cuenta que, por cada tres personas, Israel utiliza un kilo de papas y medio de chocos.
+12. Modifica el programa anterior creando una clase que permita almacenar los kilos de papas y chocos del restaurante. Implementa los siguientes métodos:
     - _public void addChocos(int x)_: Añade x kilos de chocos a los ya existentes.
     - _public void addPapas(int x_): Añade x kilos de papas a los ya existentes.
     - _public int getComensales()_: Devuelve el número de clientes que puede atender el restaurante (este es el método anterior).
