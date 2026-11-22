@@ -1,14 +1,14 @@
 **Programas**
 
-1. Realice una clase Temperatura, la cual convierta grados Celsius a Farenheit y viceversa. Para ello cree dos métodos double celsiusToFarenheit(double) y farenheitToCelsius(double). Pruebe dicha clase.
-2. Realiza una clase _Finanzas_ que convierta dólares a euros y viceversa. Codifica los métodos _dolaresToEuros_ y _eurosToDolares_. Prueba que dicha clase funciona correctamente haciendo conversiones entre euros y dólares.
+1. Realice una clase Temperatura, la cual convierta grados Celsius a Farenheit y viceversa. Para ello cree dos métodos double celsiusToFarenheit(double) y farenheitToCelsius(double). Pruebe dicha clase. [[PRG3_1_Diego]] 
+2. Realiza una clase _Finanzas_ que convierta dólares a euros y viceversa. Codifica los métodos _dolaresToEuros_ y _eurosToDolares_. Prueba que dicha clase funciona correctamente haciendo conversiones entre euros y dólares. 
 
 La clase tiene que tener:
 
 - Un constructor _Finanzas ()_ por defecto, el cual establecerá el cambio Dólar-Euro en 1.36.
 - Un constructor _Finanzas (double)_, el cual permitirá configurar el cambio dólar-euro.
-
-3. Realiza una clase _MiNumero_ que proporcione el doble, triple y cuádruple de un número proporcionado en su constructor (realiza un método para doble, otro para triple y otro para cuádruple). Haz que la clase tenga un método _main_ y comprueba los distintos métodos.
+[[PRG3_2_Diego]]
+3. Realiza una clase _MiNumero_ que proporcione el doble, triple y cuádruple de un número proporcionado en su constructor (realiza un método para doble, otro para triple y otro para cuádruple). Haz que la clase tenga un método _main_ y comprueba los distintos métodos. [[PRG3_3_Diego]]
 4. Realiza una clase _Número_ que almacene un número entero y tenga las siguientes características:
     - Constructor por defecto que inicializa a 0 el número interno.
     - Constructor que inicializa el número interno.
@@ -18,6 +18,7 @@ La clase tiene que tener:
     - Método getDoble. Devuelve el doble del valor interno.
     - Método getTriple. Devuelve el triple del valor interno.
     - Método setNumero. Inicializa de nuevo el valor interno.
+[[PRG3_4_Diego]]
 5. Modifica clase satélite de la cuestión 4, añadiendo los siguientes métodos y creando una clase de prueba:
     - Método _void variaAltura(double desplazamiento)_: Este método acepta un parámetro que será positivo o negativo dependiendo de si el satélite tiene que alejarse o acercarse a La Tierra.
     - Método _boolean enOrbita()_: Este método devolverá _false_ si el satélite está en tierra, y _true_ en caso contrario.
@@ -44,7 +45,7 @@ Para la realización del ejercicio toma como referencia los siguientes datos:
 
 Crea además un método _main_ para testear y verificar los métodos de esta clase.
 
-7. Crea una clase con un método _millasAMetros()_ que toma como parámetro de entrada un valor en millas marinas y las convierte a metros. Una vez tengas este método escribe otro _millasAKilometros()_ que realice la misma conversión, pero esta vez exprese el resultado en kilómetros. Nota: 1 milla marina equivale a 1852 metros.
+7. Crea una clase con un método _millasAMetros()_ que toma como parámetro de entrada un valor en millas marinas y las convierte a metros. Una vez tengas este método escribe otro _millasAKilometros()_ que realice la misma conversión, pero esta vez exprese el resultado en kilómetros. Nota: 1 milla marina equivale a 1852 metros. [[PRG3_7_Diego]]
 8. Crea la clase _Coche_ con dos constructores. Uno no toma parámetros y el otro sí. Los dos constructores inicializarán los atributos marca y modelo de la clase. Crea dos objetos (cada objeto llama a un constructor distinto) y verifica que todo funciona correctamente.
 9. Implementa una clase _Consumo_, la cual forma parte de la centralita electrónica de un coche y tiene las siguientes características:
     - Atributos:
@@ -64,9 +65,8 @@ Crea además un método _main_ para testear y verificar los métodos de esta cla
 – consumoMedio. Consumo medio del vehículo (en litros cada 100 kilómetros).
 
 – consumoEuros. Consumo medio del vehículo (en euros cada 100 kilómetros).
-
 No olvides crear un constructor para la clase que establezca el valor de los atributos. Elige el tipo de datos más apropiado para cada atributo.
-
+[[PRG3_9_Diego]]
 10. Para la clase anterior implementa los siguientes métodos, los cuales podrán modificar los valores de los atributos de la clase:
     - setKms
     - setLitros
