@@ -82,4 +82,4 @@ No olvides crear un constructor para la clase que establezca el valor de los atr
     - _public int getComensales()_: Devuelve el número de clientes que puede atender el restaurante (este es el método anterior).
     - _public void showChocos()_: Muestra por pantalla los kilos de chocos que hay en el almacen.
     - _public void showPapas()_: Muestra por pantalla los kilos de papas que hay en el almacen.
-
+[[PRG3_12_Diego]]
