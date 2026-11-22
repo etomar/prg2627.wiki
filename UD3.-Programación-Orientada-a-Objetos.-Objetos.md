@@ -74,7 +74,7 @@ No olvides crear un constructor para la clase que establezca el valor de los atr
     - setVmed
     - setPgas
 
-11. El restaurante mejicano de Israel cuya especialidad son las papas con chocos nos pide diseñar un método con el que se pueda saber cuántos clientes pueden atender con la materia prima que tienen en el almacén. El método recibe la cantidad de papas y chocos en kilos y devuelve el número de clientes que puede atender el restaurante teniendo en cuenta que, por cada tres personas, Israel utiliza un kilo de papas y medio de chocos.
+11. El restaurante mejicano de Israel cuya especialidad son las papas con chocos nos pide diseñar un método con el que se pueda saber cuántos clientes pueden atender con la materia prima que tienen en el almacén. El método recibe la cantidad de papas y chocos en kilos y devuelve el número de clientes que puede atender el restaurante teniendo en cuenta que, por cada tres personas, Israel utiliza un kilo de papas y medio de chocos. [[PRG3_11_Diego]]
 
 12. Modifica el programa anterior creando una clase que permita almacenar los kilos de papas y chocos del restaurante. Implementa los siguientes métodos:
     - _public void addChocos(int x)_: Añade x kilos de chocos a los ya existentes.
