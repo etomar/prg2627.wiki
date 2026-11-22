@@ -22,7 +22,7 @@ La clase tiene que tener:
 5. Modifica clase satélite de la cuestión 4, añadiendo los siguientes métodos y creando una clase de prueba:
     - Método _void variaAltura(double desplazamiento)_: Este método acepta un parámetro que será positivo o negativo dependiendo de si el satélite tiene que alejarse o acercarse a La Tierra.
     - Método _boolean enOrbita()_: Este método devolverá _false_ si el satélite está en tierra, y _true_ en caso contrario.
-    - Método _void variaPosicion(double variap, double variam)_: Este método permite modificar los atributos de posición (meridiano y paralelo) mediante los parámetros variap y variam. Estos parámetros serán valores positivos o negativos relativos que harán al satélite modificar su posición.|| [[PRG3_5_Itzel]] 
+    - Método _void variaPosicion(double variap, double variam)_: Este método permite modificar los atributos de posición (meridiano y paralelo) mediante los parámetros variap y variam. Estos parámetros serán valores positivos o negativos relativos que harán al satélite modificar su posición.|| [[PRG3_5_Itzel]] || [[PRG3_5_Diego]]
 6. Crea la clase _Peso_, la cual tendrá las siguientes características:
     - Deberá tener un atributo donde se almacene el peso de un objeto en kilogramos.
     - En el constructor se le pasará el peso y la medida en la que se ha tomado (‘Lb’ para libras, ‘Li’ para lingotes, ‘Oz’ para onzas, ‘P’ para peniques, ‘K’ para kilos, ‘G’ para gramos y ‘Q’ para quintales).
