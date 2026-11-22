@@ -15,7 +15,7 @@ public class Ejercicio11 {
         int personas;
 
         cantidad_papas *= 3;
-        kg_chocos = (kg_chocos * 0.5) / 3;
+        kg_chocos = (kg_chocos * 3) / 0.5;
 
         if (cantidad_papas < kg_chocos){ //Las papas no se pueden servir sin chocos y viceversa
             personas = (int)cantidad_papas;
