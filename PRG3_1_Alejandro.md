@@ -1,4 +1,4 @@
-```
+```java
 public class Temperatura {
     public double celsiusToFarenheit(double c) {
         return (c * 9 / 5) + 32;
