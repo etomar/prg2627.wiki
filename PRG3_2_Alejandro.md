@@ -21,7 +21,9 @@ return euros * this.cambio; }
 
 }
 
-public class test_Finanzas { public static void main(String[] args) {
+public class test_Finanzas { 
+
+public static void main(String[] args) {
 
 Finanzas f1 = new Finanzas(); System.out.println("100€ a dólares (1.36)
 " + f1.eurosToDolares(100))
