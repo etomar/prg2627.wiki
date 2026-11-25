@@ -45,7 +45,7 @@ Para la realización del ejercicio toma como referencia los siguientes datos:
 
 Crea además un método _main_ para testear y verificar los métodos de esta clase. [[PRG3_6_Itzel]] 
 
-7. Crea una clase con un método _millasAMetros()_ que toma como parámetro de entrada un valor en millas marinas y las convierte a metros. Una vez tengas este método escribe otro _millasAKilometros()_ que realice la misma conversión, pero esta vez exprese el resultado en kilómetros. Nota: 1 milla marina equivale a 1852 metros. [[PRG3_7_Diego]]|| [[PRG3_7_Itzel]] 
+7. Crea una clase con un método _millasAMetros()_ que toma como parámetro de entrada un valor en millas marinas y las convierte a metros. Una vez tengas este método escribe otro _millasAKilometros()_ que realice la misma conversión, pero esta vez exprese el resultado en kilómetros. Nota: 1 milla marina equivale a 1852 metros. [[PRG3_7_Diego]]|| [[PRG3_7_Itzel]] | [[PRG3_7_Álvaro]]
 8. Crea la clase _Coche_ con dos constructores. Uno no toma parámetros y el otro sí. Los dos constructores inicializarán los atributos marca y modelo de la clase. Crea dos objetos (cada objeto llama a un constructor distinto) y verifica que todo funciona correctamente.|| [[PRG3_8_Itzel]] 
 9. Implementa una clase _Consumo_, la cual forma parte de la centralita electrónica de un coche y tiene las siguientes características:
     - Atributos:
