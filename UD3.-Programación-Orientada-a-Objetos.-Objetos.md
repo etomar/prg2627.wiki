@@ -8,7 +8,7 @@ La clase tiene que tener:
 - Un constructor _Finanzas ()_ por defecto, el cual establecerá el cambio Dólar-Euro en 1.36.
 - Un constructor _Finanzas (double)_, el cual permitirá configurar el cambio dólar-euro.
 [[PRG3_2_Diego]]|| [[PRG3_2_Itzel]] | [[PRG3_2_Alejandro]] | [[PRG3_2_David]] |
-3. Realiza una clase _MiNumero_ que proporcione el doble, triple y cuádruple de un número proporcionado en su constructor (realiza un método para doble, otro para triple y otro para cuádruple). Haz que la clase tenga un método _main_ y comprueba los distintos métodos. [[PRG3_3_Diego]]|| [[PRG3_3_Itzel]] | [[PRG3_3_Álvaro]]
+3. Realiza una clase _MiNumero_ que proporcione el doble, triple y cuádruple de un número proporcionado en su constructor (realiza un método para doble, otro para triple y otro para cuádruple). Haz que la clase tenga un método _main_ y comprueba los distintos métodos. [[PRG3_3_Diego]]|| [[PRG3_3_Itzel]] | [[PRG3_3_Álvaro]] | [[PRG3_3_David]] |
 4. Realiza una clase _Número_ que almacene un número entero y tenga las siguientes características:
     - Constructor por defecto que inicializa a 0 el número interno.
     - Constructor que inicializa el número interno.
