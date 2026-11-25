@@ -1,7 +1,7 @@
 ``` java
 public class Restaurante
 {
-    //Ejercicio 11 de la UD3 el cual lo elegí en clase, hecho por robert jackson 
+   
 
     private int papas;
     private int chocos;
