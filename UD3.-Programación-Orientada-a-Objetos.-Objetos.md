@@ -1,6 +1,6 @@
 **Programas**
 
-1. Realice una clase Temperatura, la cual convierta grados Celsius a Farenheit y viceversa. Para ello cree dos métodos double celsiusToFarenheit(double) y farenheitToCelsius(double). Pruebe dicha clase. [[PRG3_1_Diego]]|| [[PRG3_1_Itzel]] | [[PRG3_1_Álvaro]]
+1. Realice una clase Temperatura, la cual convierta grados Celsius a Farenheit y viceversa. Para ello cree dos métodos double celsiusToFarenheit(double) y farenheitToCelsius(double). Pruebe dicha clase. [[PRG3_1_Diego]]|| [[PRG3_1_Itzel]] | [[PRG3_1_Álvaro]] | [[PRG3_1_Alejandro]]
 2. Realiza una clase _Finanzas_ que convierta dólares a euros y viceversa. Codifica los métodos _dolaresToEuros_ y _eurosToDolares_. Prueba que dicha clase funciona correctamente haciendo conversiones entre euros y dólares. 
 
 La clase tiene que tener:
