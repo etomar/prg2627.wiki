@@ -1,48 +1,71 @@
 ``` java
-package RESTAURANTE;
-
 public class Restaurante
 {
+    //Ejercicio 11 de la UD3 el cual lo elegí en clase, hecho por robert jackson 
+
     private int papas;
     private int chocos;
-    
-    
-    public Restaurante(int papas, int chocos)
+
+    public restaurante(int papas, int chocos)
     {
         this.papas = papas;
         this.chocos = chocos;
     }
-
-    public int calcularPedidos()
+    
+    public int calcularPedido()
     {
-        int clientesPorpapas = papas * 3;
-        int clientesPorchocos = chocos * 6;
+        int clientesPorPapas = papas * 3;
+        int clientesPorChocos = chocos * 6;
 
+        return (clientesPorPapas < clientesPorChocos) ? clientesPorPapas : clientesPorChocos;
+    }
 
-        if (clientesPorpapas < clientesPorchocos)
-        {
-            return clientesPorpapas;
-        }
-        else
-        {
-            return clientesPorchocos;
-        }
+    public int getPapas()
+    {
+        return papas;
+    }
+
+    public int getChocos()
+    {
+        return chocos;
+    }
+
+    public void setPapas(int papas)
+    {
+        this.papas = papas;
+    }
+
+    public void setChocos(int chocos)
+    {
+        this.chocos = chocos;
+    }
+
+    public void mostrarAmbos()
+    {
+        System.out.println("mostrar la cantidad de papas y chocos que hay.");
+        System.out.println("papas: " + papas);
+        System.out.println("chocos: " + chocos);
     }
 }
   
 // MAIN
 
 
-public class Menu
+public class testRestaurante 
 {
     public static void main(String[] args)
     {
-        Restaurante restauranteIsrael = new Restaurante(10, 6);
+        restaurante israelRestaurante = new restaurante(10, 5);
 
-        int totalClientes = restauranteIsrael.calcularPedidos();
+        int totalClientes = israelRestaurante.calcularPedido();
+        System.out.println("El restaurante puede atender a: " + totalClientes + " clientes");
+    
+        israelRestaurante.setChocos(15);
+        israelRestaurante.setPapas(21);
         
-        System.out.println("el restaurante puede atender a: " + totalClientes + " clientes");
+        israelRestaurante.mostrarAmbos();
     }
 }
+
 
 ```
