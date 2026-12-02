@@ -9,7 +9,7 @@
 Realice un programa que lea desde el teclado los valores de m y n. comprobar que m es mayor que n y calcular el número de combinaciones.
 7.	Escriba un programa que lea varias líneas de texto y determine la media de caracteres (incluyendo signos de puntuación y espacios en blanco) en cada línea. Estructure el programa de modo que se continúen leyendo líneas hasta encontrar una línea en blanco(es decir, el primer carácter es \n).
 8.	Diseñe un programa que dada una cantidad a pagar y el dinero con el que se paga, devuelva desglosado en billetes y monedas el dinero que sobre.
-PROGRAMAS RECURSIVOS
+# PROGRAMAS RECURSIVOS
 9.	Implemente un subprograma que realice la serie de Fibonacci, que es:
 	Fibonacci (1)= Fibonacci (2)=1
 	N > 2 Fibonacci (n)= Fibonacci (n-1) + Fibonacci (n-2)
