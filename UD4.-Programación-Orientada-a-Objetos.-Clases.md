@@ -18,10 +18,15 @@ Realice un programa que lea desde el teclado los valores de m y n. comprobar que
 12.	El máximo común divisor(m.c.d.) entre dos números enteros mayores que cero viene dado por la siguiente forma:
  
 Escriba un programa que calcule el máximo común divisor entre dos números.
+
 13.	Para obtener el número de tarot de una persona, hay que sumar los números de su fecha de nacimiento y reducirlos a un solo dígito. Realice un programa que lea una fecha de teclado y escriba el número del tarot a partir de la fecha leída. La fecha estará formada por tres números enteros, el día, el mes y el año(4 dígitos). Ejemplo: Supóngase que una persona nace el día 1 de julio de 1966. La suma 1+7+1996=1974. El resultado obtenido no está formado por un solo dígito, por lo que habrá que sumar las cuatro cifras que componen el número: 1+9+7+4=21. Al igual que antes, el resultado no está formado por un dígito por lo que repetir el proceso, 2+1=3, El resultado obtenido es el número del tarot 3.
+
 14.	Implemente un subprograma que halle cual es la primera potencia en base 2 mayor que un número que pasamos como parámetro, devolviendo el valor de dicha potencia y el exponente al que está elevado.
+
 15.	Implemente un subprograma que calcule recursivamente en cuanto  se convierte un capital C al final de N años y a un interés I.
+
 16.	Calcule el primer término de la siguiente serie que sea mayor o igual a un valor V que se le pasa como parámetro y devuelva el lugar que ocupa en la serie y el valor.
 A1=0
 An=n+(An-1)!
+
 17.	Calcule el valor de la serie donde n es un valor que se pasa como parámetro al subprograma que hace el cálculo.  
