@@ -6,7 +6,7 @@
 5.	Cree una clase prueba que tenga dos métodos (primero y segundo). El método segundo llamará al método primero dos veces, de forma normal y tilizando this. Verifica que ambas llamadas son equivalentes.| [[PRG4_5_Itzel]] |
 6.	El número de combinaciones de m elementos tomados de n en n es:
  		donde m!=m*(m-1)*…*1
-Realice un programa que lea desde el teclado los valores de m y n. comprobar que m es mayor que n y calcular el número de combinaciones.
+Realice un programa que lea desde el teclado los valores de m y n. comprobar que m es mayor que n y calcular el número de combinaciones.| [[PRG4_6_Itzel]] |
 7.	Escriba un programa que lea varias líneas de texto y determine la media de caracteres (incluyendo signos de puntuación y espacios en blanco) en cada línea. Estructure el programa de modo que se continúen leyendo líneas hasta encontrar una línea en blanco(es decir, el primer carácter es \n).
 8.	Diseñe un programa que dada una cantidad a pagar y el dinero con el que se paga, devuelva desglosado en billetes y monedas el dinero que sobre.
 # PROGRAMAS RECURSIVOS
